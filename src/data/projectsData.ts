@@ -24,6 +24,58 @@ import type { Project } from "@/types";
  */
 export const projects: Project[] = [
   {
+    id: "pizzabari",
+    title: "Pizzabari (PizzaHub)",
+    category: "Food Ordering Platform",
+    description:
+      "A full-stack pizza ordering and delivery platform with 3 role-based dashboards (Customer, Vendor, Admin), authentication with role-based access control, and Stripe payments.",
+    imageUrl: "", // e.g. "/projects/pizzabari.png"
+    imageAlt: "Preview of the Pizzabari pizza ordering platform",
+    accent: "indigo",
+    tech: [
+      "nextjs",
+      "typescript",
+      "tailwind",
+      "nodejs",
+      "express",
+      "mongodb",
+      "mongoose",
+      "auth",
+      "restapi",
+    ],
+    links: {
+      live: "https://assignment-9-client-nine.vercel.app",
+      github: "https://github.com/Sabbirromanbai/Assignment-9-client",
+      details: "",
+    },
+  },
+  {
+    id: "goodtogether",
+    title: "GoodTogether",
+    category: "Community Event Platform",
+    description:
+      "A community social service event platform where people can create, discover, join and manage events, with Google sign-in and protected routes.",
+    imageUrl: "", // e.g. "/projects/goodtogether.png"
+    imageAlt: "Preview of the GoodTogether community event platform",
+    accent: "emerald",
+    tech: [
+      "nextjs",
+      "typescript",
+      "tailwind",
+      "nodejs",
+      "express",
+      "mongodb",
+      "mongoose",
+      "auth",
+      "restapi",
+    ],
+    links: {
+      live: "https://a-client-beta.vercel.app",
+      github: "https://github.com/Sabbirromanbai/A-client",
+      details: "",
+    },
+  },
+  {
     id: "fitlog",
     title: "FitLog",
     category: "Fitness Tracking",

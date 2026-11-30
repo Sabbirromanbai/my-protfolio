@@ -73,6 +73,66 @@ const tech = {
 
 export const projects: Project[] = [
   {
+    id: "pizzabari",
+    title: "Pizzabari (PizzaHub)",
+    eyebrow: "Food Ordering Platform",
+    description:
+      "A full-stack pizza ordering and delivery platform with 3 role-based dashboards (Customer, Vendor, Admin), authentication with role-based access control, and Stripe payments.",
+    longDescription:
+      "Three role-based dashboards — Customer, Vendor, and Admin — with authentication, role-based access control, and Stripe payments.",
+    image: "/projects/pizzabari.png",
+    imageAlt: "Pizzabari pizza ordering platform preview",
+    accent: "from-orange-500 via-red-500 to-rose-500",
+    technologies: [tech.next, tech.react, tech.ts, tech.tailwind, tech.node, tech.mongo, tech.auth, tech.api],
+    liveUrl: "https://assignment-9-client-nine.vercel.app",
+    githubUrl: "https://github.com/Sabbirromanbai/Assignment-9-client",
+    featured: true,
+    status: "Live project",
+    overview:
+      "Pizzabari is a full-stack pizza ordering and delivery platform. It provides 3 role-based dashboards (Customer, Vendor, Admin), authentication with role-based access control, and Stripe payments.",
+    features: [
+      "Separate role-based dashboards for customers, vendors, and admins.",
+      "Authentication with role-based access control.",
+      "Stripe payments.",
+    ],
+    challenges: [
+      "Serving three different user roles with different permissions from one platform.",
+    ],
+    improvements: [
+      "Add a verified screenshot and a fuller case study to this page.",
+    ],
+  },
+  {
+    id: "goodtogether",
+    title: "GoodTogether",
+    eyebrow: "Community Event Platform",
+    description:
+      "A community social service event platform where people can create, discover, join and manage events, with Google sign-in and protected routes.",
+    longDescription:
+      "Create, discover, join, and manage community social service events, with Google sign-in and protected routes.",
+    image: "/projects/goodtogether.png",
+    imageAlt: "GoodTogether community event platform preview",
+    accent: "from-teal-400 via-emerald-500 to-green-500",
+    technologies: [tech.next, tech.react, tech.ts, tech.tailwind, tech.node, tech.mongo, tech.auth, tech.api],
+    liveUrl: "https://a-client-beta.vercel.app",
+    githubUrl: "https://github.com/Sabbirromanbai/A-client",
+    featured: true,
+    status: "Live project",
+    overview:
+      "GoodTogether is a community social service event platform where people can create, discover, join and manage events. It uses Google sign-in and protected routes.",
+    features: [
+      "Create, discover, join, and manage community events.",
+      "Google sign-in.",
+      "Protected routes for signed-in users.",
+    ],
+    challenges: [
+      "Keeping event discovery open while protecting event management behind sign-in.",
+    ],
+    improvements: [
+      "Add a verified screenshot and a fuller case study to this page.",
+    ],
+  },
+  {
     id: "bazardor",
     title: "BazarDor",
     eyebrow: "Assignment 7 · Market Price Tracker",

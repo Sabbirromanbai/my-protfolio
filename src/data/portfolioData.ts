@@ -23,7 +23,8 @@ export const personalInfo: PersonalInfo = {
   // Leave empty to display the built-in avatar placeholder, or add your image to public/profile.jpg
   avatarUrl: "/profile.jpg",
   // Leave empty to display an informative notice, or add your PDF to public/resume.pdf
-  resumeUrl: "/Md_Sabbir_Hossen_Developer_Resume.pdf",
+  resumeUrl:
+    "https://drive.google.com/file/d/1DfPgLJreAViwHwjy12T8aWtS-0T7IfiK/view?usp=drivesdk",
   // Social links will only be displayed when a valid URL is provided below
   socialLinks: {
     github: "", // e.g., "https://github.com/your-username"
