@@ -277,39 +277,6 @@ export const projects: Project[] = [
       "Improve form validation feedback with inline error styles.",
     ],
   },
-  {
-    id: "pin-matcher",
-    title: "Pin Matcher",
-    eyebrow: "Practice · Interactive UI",
-    description:
-      "A small interactive application for practising PIN generation, matching, and validation logic.",
-    longDescription:
-      "A focused JavaScript practice project for connecting user input, conditional logic, and visible feedback.",
-    image: "/projects/pin-matcher.png",
-    imageAlt: "Pin Matcher application interface for generating and verifying PINs",
-    accent: "from-fuchsia-500 via-violet-500 to-indigo-500",
-    technologies: [tech.html, tech.css, tech.js, tech.git, tech.vscode],
-    liveUrl: "https://sabbirromanbai.github.io/pin-matcher/",
-    githubUrl: "https://github.com/Sabbirromanbai/pin-matcher",
-    status: "Live project",
-    overview:
-      "An interactive PIN Matcher application: generate a random PIN, enter it on a keypad, submit, and verify. Wrong and right attempts get immediate visual feedback, with try counters handling validation logic.",
-    features: [
-      "Random 4-digit PIN generation.",
-      "Keypad input for entering the PIN.",
-      "Match verification with success and error feedback.",
-      "Limited attempts with a counter for validation practice.",
-    ],
-    challenges: [
-      "Wiring numeric keypad input to the verification logic state.",
-      "Designing clear, instant success and error feedback states in plain CSS.",
-    ],
-    improvements: [
-      "Add shake animations on failed attempts.",
-      "Include reset and hint flows for a better user experience.",
-      "Refactor verification logic into small, testable functions.",
-    ],
-  },
 ];
 
 export function getProject(id: string): Project | undefined {
