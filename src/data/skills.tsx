@@ -57,6 +57,7 @@ export type SkillCategoryId =
   | "database"
   | "auth"
   | "tools"
+  | "devops"
   | "payments-testing-ai";
 
 export const skillCategories: {
@@ -72,6 +73,7 @@ export const skillCategories: {
   { id: "database", title: "Database", description: "Persistent data models and queries.", accentGradient: "from-emerald-500 via-teal-500 to-cyan-500", iconClass: "text-emerald-500 dark:text-emerald-400" },
   { id: "auth", title: "Authentication & Security", description: "Secure login flows and access control.", accentGradient: "from-amber-500 via-orange-500 to-rose-500", iconClass: "text-amber-500 dark:text-amber-400" },
   { id: "tools", title: "Developer Tools", description: "Workflow, version control, and editors.", accentGradient: "from-cyan-500 via-sky-500 to-blue-500", iconClass: "text-cyan-500 dark:text-cyan-400" },
+  { id: "devops", title: "DevOps & Automation", description: "Containers, pipelines, deployment and automation.", accentGradient: "from-sky-500 via-blue-500 to-indigo-500", iconClass: "text-sky-500 dark:text-sky-400" },
   { id: "payments-testing-ai", title: "AI, SaaS & Payments", description: "AI features, SaaS products, and payment integrations.", accentGradient: "from-pink-500 via-rose-500 to-orange-500", iconClass: "text-pink-500 dark:text-pink-400" },
 ];
 
@@ -355,7 +357,7 @@ export const skills: Skill[] = [
     relatedProjects: ["gashisab", "chamber-serial-lite"],
   },
   {
-    slug: "postgresql-neon", name: "PostgreSQL / Neon", categoryId: "database", Icon: LayersIcon, iconClass: "text-sky-600",
+    slug: "postgresql-neon", name: "PostgreSQL / Neon", categoryId: "devops", Icon: LayersIcon, iconClass: "text-sky-600",
     overview: "Relational database with serverless Postgres hosting for structured product data.",
     useCases: ["Relational schema design", "Serverless Postgres", "SQL queries"],
     status: "Learning", statusNote: "Chamber Serial Lite runs on Neon Postgres.",
@@ -371,7 +373,7 @@ export const skills: Skill[] = [
     relatedProjects: [],
   },
   {
-    slug: "cloudflare-workers", name: "Cloudflare Workers", categoryId: "tools", Icon: ServerIcon, iconClass: "text-orange-500",
+    slug: "cloudflare-workers", name: "Cloudflare Workers", categoryId: "devops", Icon: ServerIcon, iconClass: "text-orange-500",
     overview: "Edge deployment platform hosting my live SaaS frontends worldwide.",
     useCases: ["Edge hosting", "Fast global delivery", "Custom domains"],
     status: "Comfortable", statusNote: "GasHisab and Chamber Serial Lite are live on it.",
@@ -379,7 +381,7 @@ export const skills: Skill[] = [
     relatedProjects: ["gashisab", "chamber-serial-lite"],
   },
   {
-    slug: "vercel-render", name: "Vercel & Render", categoryId: "tools", Icon: ServerIcon, iconClass: "text-zinc-700 dark:text-zinc-200",
+    slug: "vercel-render", name: "Vercel & Render", categoryId: "devops", Icon: ServerIcon, iconClass: "text-zinc-700 dark:text-zinc-200",
     overview: "Deployment platforms for frontends and Node backends with CI from GitHub.",
     useCases: ["Frontend deployments", "Backend hosting", "Environment variables"],
     status: "Comfortable", statusNote: "Portfolio on Vercel, GasHisab API on Render.",
@@ -411,6 +413,31 @@ export const skills: Skill[] = [
     relatedProjects: ["gashisab", "chamber-serial-lite"],
   },
 
+  {
+    slug: "docker", name: "Docker", categoryId: "devops", Icon: LayersIcon, iconClass: "text-sky-500",
+    overview: "Containerising applications so they run the same on my machine and on the server.",
+    useCases: ["Dockerfile writing", "Containerised dev environments", "Image builds"],
+    status: "Learning", statusNote: "Hands-on Docker course project and practice builds.",
+    roadmap: ["Images & containers", "Docker Compose", "Production deployment"],
+    relatedProjects: [],
+  },
+  {
+    slug: "cicd-pipeline", name: "CI/CD Pipeline", categoryId: "devops", Icon: GitIcon, iconClass: "text-indigo-500",
+    overview: "Automated build-and-deploy pipelines so every push is checked and shipped safely.",
+    useCases: ["Automated builds on push", "Deploy pipelines", "Build verification"],
+    status: "Learning", statusNote: "Hands-on CI/CD practice; my live sites deploy from GitHub pushes.",
+    roadmap: ["GitHub Actions workflows", "Test gates in pipeline", "Rollback strategies"],
+    relatedProjects: ["gashisab", "chamber-serial-lite"],
+  },
+  {
+    slug: "automation", name: "Automation", categoryId: "devops", Icon: SparklesIcon, iconClass: "text-violet-500",
+    overview: "Automating repetitive business and development tasks with code and AI agents.",
+    useCases: ["Business workflow automation", "AI agent workflows", "Scheduled jobs & watchers"],
+    status: "Learning", statusNote: "Building automation into my SaaS products and daily workflows.",
+    roadmap: ["Webhook-driven flows", "Agent tooling", "Monitoring & alerts"],
+    relatedProjects: ["gashisab"],
+  },
+
 ];
 
 export const skillsByCategory = skillCategories.map((category) => ({
@@ -436,5 +463,6 @@ export const skillCategoryIcons: Record<SkillCategoryId, React.ComponentType<{ c
   database: MongoIcon,
   auth: ShieldIcon,
   tools: VscodeIcon,
+  devops: ServerIcon,
   "payments-testing-ai": CardIcon,
 };
