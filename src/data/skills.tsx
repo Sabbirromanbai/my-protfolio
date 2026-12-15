@@ -107,9 +107,9 @@ export const skills: Skill[] = [
     slug: "typescript", name: "TypeScript", categoryId: "frontend", Icon: TsIcon, iconClass: "text-blue-600",
     overview: "Type-safe JavaScript that I use to keep larger React/Next.js codebases predictable.",
     useCases: ["Typed props and state", "Shared domain interfaces", "Safer API data handling"],
-    status: "Comfortable", statusNote: "Used across GasHisab, Chamber Serial Lite, FitLog and this portfolio.",
+    status: "Comfortable", statusNote: "Used across GasHisab, Chamber Serial Lite, HaatBazaar and this portfolio.",
     roadmap: ["Basic & utility types", "Generics in components", "Strict-mode codebase practice"],
-    relatedProjects: ["gashisab", "chamber-serial-lite", "fitlog"],
+    relatedProjects: ["gashisab", "chamber-serial-lite", "haatbazaar"],
   },
   {
     slug: "react", name: "React", categoryId: "frontend", Icon: ReactIcon, iconClass: "text-cyan-500",
@@ -117,7 +117,7 @@ export const skills: Skill[] = [
     useCases: ["Reusable component design", "Hooks: state & effects", "Context for shared state"],
     status: "Comfortable", statusNote: "Powers the dashboards of my live SaaS products.",
     roadmap: ["Hooks deep-dive", "Context & composition", "Performance optimisation"],
-    relatedProjects: ["gashisab", "chamber-serial-lite", "fitlog", "bazardor"],
+    relatedProjects: ["gashisab", "chamber-serial-lite", "haatbazaar", "bazardor"],
   },
   {
     slug: "nextjs", name: "Next.js", categoryId: "frontend", Icon: NextjsIcon, iconClass: "text-zinc-700 dark:text-zinc-200",
@@ -125,7 +125,7 @@ export const skills: Skill[] = [
     useCases: ["App Router pages & routing", "Server Components & metadata", "Vercel deployments"],
     status: "Comfortable", statusNote: "GasHisab and Chamber Serial Lite are live on it.",
     roadmap: ["App Router fundamentals", "Data fetching & caching", "Image & font optimisation"],
-    relatedProjects: ["gashisab", "chamber-serial-lite", "bazardor", "fitlog"],
+    relatedProjects: ["gashisab", "chamber-serial-lite", "bazardor", "haatbazaar"],
   },
   {
     slug: "tailwind", name: "Tailwind CSS", categoryId: "frontend", Icon: TailwindIcon, iconClass: "text-cyan-600",
@@ -133,7 +133,7 @@ export const skills: Skill[] = [
     useCases: ["Theming with design tokens", "Dark mode variants", "Responsive utility layouts"],
     status: "Comfortable", statusNote: "Primary styling tool in all recent projects.",
     roadmap: ["Custom theme tokens", "Advanced selectors & variants", "Motion with utilities"],
-    relatedProjects: ["bazardor", "fitlog"],
+    relatedProjects: ["bazardor", "haatbazaar"],
   },
 
   // ── UI Libraries ─────────────────────────────────────────────────────
@@ -155,11 +155,11 @@ export const skills: Skill[] = [
   },
   {
     slug: "daisyui", name: "daisyUI", categoryId: "ui-libraries", Icon: UiBoxIcon, iconClass: "text-emerald-500",
-    overview: "Tailwind component library used in my deployed FitLog assignment.",
+    overview: "Tailwind component library used across my deployed projects.",
     useCases: ["Themed Tailwind components", "Utility + component hybrid styling", "Fast prototype UI"],
-    status: "Comfortable", statusNote: "Used across FitLog's interface.",
+    status: "Comfortable", statusNote: "Used across my project interfaces.",
     roadmap: ["Theme system", "Component composition", "Custom design tokens"],
-    relatedProjects: ["fitlog"],
+    relatedProjects: ["haatbazaar"],
   },
 
   // ── Backend ──────────────────────────────────────────────────────────
@@ -185,7 +185,7 @@ export const skills: Skill[] = [
     useCases: ["Fetching product/workout data", "Auth request flows", "API integration in Next.js"],
     status: "Comfortable", statusNote: "Integrated live APIs in deployed projects.",
     roadmap: ["HTTP methods & status codes", "Designing clean endpoints", "Caching strategies"],
-    relatedProjects: ["bazardor", "fitlog"],
+    relatedProjects: ["bazardor", "haatbazaar"],
   },
   {
     slug: "cors", name: "CORS", categoryId: "backend", Icon: ShieldIcon, iconClass: "text-rose-500",
@@ -271,7 +271,7 @@ export const skills: Skill[] = [
     useCases: ["Commit history discipline", "Branching for features", "Resolving conflicts"],
     status: "Comfortable", statusNote: "Used daily for every project.",
     roadmap: ["Branching strategies", "Interactive rebase", "Tagging releases"],
-    relatedProjects: ["bazardor", "fitlog"],
+    relatedProjects: ["bazardor", "haatbazaar"],
   },
   {
     slug: "github", name: "GitHub", categoryId: "tools", Icon: GithubIcon, iconClass: "text-zinc-800 dark:text-zinc-100",
@@ -279,7 +279,7 @@ export const skills: Skill[] = [
     useCases: ["Public project repositories", "GitHub Pages deployments", "Vercel integration"],
     status: "Comfortable", statusNote: "All projects are hosted publicly here.",
     roadmap: ["Actions for CI", "Project boards & issues", "Contribution workflow"],
-    relatedProjects: ["bazardor", "fitlog"],
+    relatedProjects: ["bazardor", "haatbazaar"],
   },
   {
     slug: "vscode", name: "VS Code", categoryId: "tools", Icon: VscodeIcon, iconClass: "text-blue-500",

@@ -71,6 +71,11 @@ const tech = {
   vscode: { name: "VS Code", className: "text-blue-500", Icon: VscodeIcon },
 } satisfies Record<string, ProjectTech>;
 
+
+/** Real screenshot of the live site (generated from the deployed URL). */
+const shot = (url: string) =>
+  `https://api.microlink.io?url=${encodeURIComponent(url)}&screenshot=true&meta=false&embed=screenshot.url`;
+
 export const projects: Project[] = [
   {
     id: "gashisab",
@@ -80,7 +85,7 @@ export const projects: Project[] = [
       "A Bangladesh-focused LPG dealer management SaaS — customer, stock, sales and due hisab, refill workflow, dashboard analytics, and a Bangla AI assistant that understands dealer commands.",
     longDescription:
       "Complete digital hisab for LPG dealers: stock, sales, customer dues, refill tracking, reports — plus a Bangla AI assistant.",
-    image: "/projects/gashisab.svg",
+    image: shot("https://gashisab-web.sabbirbai811.workers.dev/"),
     imageAlt: "GasHisab LPG dealer management dashboard preview",
     accent: "from-violet-500 via-fuchsia-500 to-orange-400",
     technologies: [tech.next, tech.react, tech.ts, tech.tailwind, tech.node, tech.mongo, tech.api],
@@ -116,7 +121,7 @@ export const projects: Project[] = [
       "A live patient serial queue app for doctor chambers in Bangladesh — patients scan a per-chamber QR code and watch their serial live, no login needed.",
     longDescription:
       "Per-chamber QR, live serial view for patients without login, and a role-based dashboard for chamber staff.",
-    image: "/projects/chamber-serial-lite.svg",
+    image: shot("https://chamber-serial-lite.sabbirbai811.workers.dev"),
     imageAlt: "Chamber Serial Lite patient serial queue preview",
     accent: "from-cyan-400 via-sky-500 to-violet-500",
     technologies: [tech.next, tech.react, tech.ts, tech.tailwind, tech.api],
@@ -143,6 +148,42 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "haatbazaar",
+    title: "HaatBazaar",
+    eyebrow: "E-commerce · Online Bazaar",
+    description:
+      "A complete Bangladeshi e-commerce web app — product catalogue with search, filters and flash sale, cart drawer, and checkout with Cash on Delivery and bKash.",
+    longDescription:
+      "Bangladesh's online bazaar: 6 categories, flash sale, cart and checkout with COD/bKash, order lookup by phone number.",
+    image: shot("https://haatbazaar.vercel.app"),
+    imageAlt: "HaatBazaar homepage — Bangladesh's online bazaar",
+    accent: "from-emerald-500 via-green-500 to-amber-400",
+    technologies: [tech.next, tech.react, tech.ts, tech.tailwind, tech.mongo, tech.api],
+    liveUrl: "https://haatbazaar.vercel.app",
+    githubUrl: "https://github.com/Sabbirromanbai/haatbazaar",
+    featured: true,
+    status: "Live project",
+    overview:
+      "HaatBazaar is an original Bangladeshi e-commerce web app built with Next.js, TypeScript, Tailwind CSS and MongoDB. Prices are in Taka, with Cash on Delivery and bKash checkout, free delivery above ৳2,500, and a mobile-first premium green/amber design.",
+    features: [
+      "Homepage with hero, category menu, live-countdown Flash Sale and product grid.",
+      "Search, category filter, and price/rating/discount sorting.",
+      "Product detail pages with related products.",
+      "Add to Cart and Buy Now on every card, slide-in cart drawer with free-delivery progress bar.",
+      "Checkout with name, phone, address and COD or bKash — orders saved to MongoDB.",
+      "Order lookup by phone number.",
+      "Animations respecting prefers-reduced-motion; mobile-first responsive.",
+    ],
+    challenges: [
+      "Server-side delivery-fee calculation and Bangladeshi phone validation at checkout.",
+      "Keeping the shop browsable with a seed catalogue fallback when MongoDB is unreachable.",
+    ],
+    improvements: [
+      "Admin panel for products and orders.",
+      "Customer accounts with order history.",
+    ],
+  },
+  {
     id: "pizzabari",
     title: "Pizzabari (PizzaHub)",
     eyebrow: "Food Ordering Platform",
@@ -150,7 +191,7 @@ export const projects: Project[] = [
       "A full-stack pizza ordering and delivery platform with 3 role-based dashboards (Customer, Vendor, Admin), authentication with role-based access control, and Stripe payments.",
     longDescription:
       "Three role-based dashboards — Customer, Vendor, and Admin — with authentication, role-based access control, and Stripe payments.",
-    image: "/projects/pizzabari.png",
+    image: shot("https://assignment-9-client-nine.vercel.app"),
     imageAlt: "Pizzabari pizza ordering platform preview",
     accent: "from-orange-500 via-red-500 to-rose-500",
     technologies: [tech.next, tech.react, tech.ts, tech.tailwind, tech.node, tech.mongo, tech.auth, tech.api],
@@ -180,7 +221,7 @@ export const projects: Project[] = [
       "A community social service event platform where people can create, discover, join and manage events, with Google sign-in and protected routes.",
     longDescription:
       "Create, discover, join, and manage community social service events, with Google sign-in and protected routes.",
-    image: "/projects/goodtogether.png",
+    image: shot("https://a-client-beta.vercel.app"),
     imageAlt: "GoodTogether community event platform preview",
     accent: "from-teal-400 via-emerald-500 to-green-500",
     technologies: [tech.next, tech.react, tech.ts, tech.tailwind, tech.node, tech.mongo, tech.auth, tech.api],
@@ -210,7 +251,7 @@ export const projects: Project[] = [
       "A Bangla web app for tracking daily market prices of essential products in Bangladesh.",
     longDescription:
       "Browse daily product prices across categories, compare today's price with the previous one, and explore product details with a Bangla interface.",
-    image: "/projects/bazardor.png",
+    image: shot("https://assignment-7-ten-chi.vercel.app/"),
     imageAlt: "BazarDor homepage showing daily Bangladeshi market price categories",
     accent: "from-emerald-400 via-green-500 to-teal-500",
     technologies: [tech.next, tech.react, tech.js, tech.tailwind, tech.mongo, tech.auth, tech.api],
@@ -240,45 +281,6 @@ export const projects: Project[] = [
       "Add price history charts so users can see trends per product.",
       "Add an admin panel for updating product prices.",
       "Introduce saved favourites and price change notifications.",
-    ],
-  },
-  {
-    id: "fitlog",
-    title: "FitLog",
-    eyebrow: "Assignment 6 · Workout Planner",
-    description:
-      "A workout library for exploring exercises, planning sessions, and saving favourite workouts.",
-    longDescription:
-      "Browse workout details, build a personal plan, save workouts for later, sort exercises, and track workout metrics — all in a dark, gym-themed interface.",
-    image: "/projects/fitlog.png",
-    imageAlt: "FitLog hero page with the Workout Library headline and Browse Workouts button",
-    accent: "from-lime-400 via-emerald-500 to-cyan-500",
-    technologies: [tech.next, tech.react, tech.ts, tech.tailwind, tech.daisyui, tech.api],
-    liveUrl: "https://assignment-06-kappa.vercel.app/",
-    githubUrl: "https://github.com/Sabbirromanbai/A-6",
-    featured: true,
-    status: "Live project",
-    overview:
-      "FitLog is a dark-themed workout library and planning application built with Next.js. Users can explore workouts from an API, view detailed exercise information, add workouts to a personal plan, save favourites, and track live workout metrics — plans persist through localStorage.",
-    features: [
-      "Browse workouts from the FitLog API.",
-      "Detailed workout pages with equipment, tags, and step-by-step instructions.",
-      "Add workouts to a personal plan and mark them as done.",
-      "Save favourite workouts for later with instant toast feedback.",
-      "Live metrics: total exercises, workout minutes, and estimated calories.",
-      "Sort workouts by duration, calories, or rating.",
-      "Plans and saved workouts persist in localStorage.",
-      "Custom 404 page and fully responsive layout.",
-    ],
-    challenges: [
-      "Synchronising Today's Plan and Saved workouts state across pages with React Context and localStorage.",
-      "Lifting the sorting and metrics logic into reusable, type-safe TypeScript utilities.",
-      "Keeping hand-rolled dark theming accessible with readable contrast throughout DaisyUI components.",
-    ],
-    improvements: [
-      "Add a weekly progress view with saved session history.",
-      "Support filtering workouts by muscle group or equipment.",
-      "Introduce an account system so plans sync across devices.",
     ],
   },
 ];

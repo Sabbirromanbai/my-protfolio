@@ -6,13 +6,13 @@ import type { Project } from "@/types";
  *
  * How to edit this file:
  *   1. Change titles / descriptions / categories directly below.
- *   2. Add a screenshot to `public/projects/` (e.g. `public/projects/fitlog.png`)
- *      and point `imageUrl` at it: imageUrl: "/projects/fitlog.png".
+ *   2. Add a screenshot to `public/projects/` (e.g. `public/projects/haatbazaar.jpg`)
+ *      and point `imageUrl` at it: imageUrl: "/projects/haatbazaar.jpg".
  *      Leave `imageUrl` empty to keep the gradient placeholder.
  *   3. Paste your real links into `links`:
  *        live:    "https://your-live-demo.com"
  *        github:  "https://github.com/your-username/your-repo"
- *        details: "https://..." (or an internal route like "/projects/fitlog")
+ *        details: "https://..." (or an internal route like "/projects/haatbazaar")
  *      Empty strings are hidden automatically — no broken links are rendered.
  *   4. Update `tech` with the technologies each project actually uses. The
  *      available keys are listed in `ProjectTech` in `src/types/index.ts`.
@@ -72,22 +72,6 @@ export const projects: Project[] = [
     links: {
       live: "https://a-client-beta.vercel.app",
       github: "https://github.com/Sabbirromanbai/A-client",
-      details: "",
-    },
-  },
-  {
-    id: "fitlog",
-    title: "FitLog",
-    category: "Fitness Tracking",
-    description: "A fitness and workout tracking application.",
-    imageUrl: "", // e.g. "/projects/fitlog.png"
-    imageAlt: "Preview of the FitLog workout tracking application",
-    accent: "emerald",
-    // TODO: confirm the real stack used by FitLog
-    tech: ["react", "typescript", "tailwind"],
-    links: {
-      live: "",
-      github: "",
       details: "",
     },
   },

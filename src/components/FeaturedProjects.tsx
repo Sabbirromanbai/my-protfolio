@@ -19,7 +19,7 @@ const PROJECT_RGB: Record<string, string> = {
   gashisab: "192 38 211", // fuchsia
   "chamber-serial-lite": "14 165 233", // sky
   bazardor: "16 185 129", // emerald
-  fitlog: "34 211 238", // cyan
+  haatbazaar: "16 185 129", // emerald
 };
 
 function ProjectPreview({ project }: { project: Project }) {
