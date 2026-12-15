@@ -21,6 +21,13 @@
 
 html {
   scroll-behavior: smooth;
+  /* Decorative glows/auroras must never create a horizontal scrollbar.
+     `clip` (not `hidden`) keeps the sticky navbar working. */
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
 }
 
 /* Ensure anchor jumps do not hide behind sticky navbar */

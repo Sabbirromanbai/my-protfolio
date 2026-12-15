@@ -142,7 +142,7 @@ export default function Navbar() {
         {/* Ambient glow floating beneath the pill */}
         <span
           aria-hidden="true"
-          className={`nav-glow pointer-events-none absolute -inset-x-6 -bottom-2 top-2 -z-10 rounded-[1.6rem] blur-2xl transition-opacity duration-500 ${
+          className={`nav-glow pointer-events-none absolute -inset-x-2 -bottom-2 top-2 sm:-inset-x-4 lg:-inset-x-6 -z-10 rounded-[1.6rem] blur-2xl transition-opacity duration-500 ${
             scrolled ? "opacity-100" : "opacity-70"
           }`}
         />
