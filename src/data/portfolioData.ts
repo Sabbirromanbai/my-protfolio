@@ -13,13 +13,13 @@ export const navItems: NavItem[] = [
 export const personalInfo: PersonalInfo = {
   // Replace with your real name and professional title
   name: "MD SABBIR HOSSEN",
-  title: "Frontend / Full-Stack Developer",
-  tagline: "Building modern, responsive, and performant web experiences.",
-  bio: "I am a dedicated web developer passionate about building scalable, user-friendly applications using React, Next.js, and TypeScript. Committed to writing clean code and solving real-world problems.",
+  title: "Full-Stack Developer · SaaS Product Builder",
+  tagline: "Building SaaS products for Bangladesh businesses.",
+  bio: "I am a full-stack developer from Chattogram building real SaaS products for Bangladesh businesses — GasHisab for LPG dealers and Chamber Serial Lite for doctor chambers, with a Bangla AI assistant inside. I build with React, Next.js, TypeScript, Node.js and MongoDB, and I care about clean code, fast pages and software a non-technical owner can use without training.",
   email: "sabbirbai811@gmail.com",
   phone: "+880 1608941748",
   // Optional — shown as a "Location" card in the Contact section when set.
-  location: "",
+  location: "Chattogram, Bangladesh",
   // Leave empty to display the built-in avatar placeholder, or add your image to public/profile.jpg
   avatarUrl: "/profile.jpg",
   // Leave empty to display an informative notice, or add your PDF to public/resume.pdf
@@ -27,8 +27,8 @@ export const personalInfo: PersonalInfo = {
     "https://drive.google.com/file/d/1DfPgLJreAViwHwjy12T8aWtS-0T7IfiK/view?usp=drivesdk",
   // Social links will only be displayed when a valid URL is provided below
   socialLinks: {
-    github: "", // e.g., "https://github.com/your-username"
-    linkedin: "", // e.g., "https://linkedin.com/in/your-username"
+    github: "https://github.com/Sabbirromanbai",
+    linkedin: "https://www.linkedin.com/in/md-sabbir-hossen-9000593b6/",
     twitter: "",
     facebook: "",
   },

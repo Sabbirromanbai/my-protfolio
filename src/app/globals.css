@@ -1145,3 +1145,47 @@ body {
     --card-scale: 1;
   }
 }
+
+/* ── Premium polish (2026-12-15) ─────────────────────────────────────────── */
+::selection {
+  background: rgb(99 102 241 / 0.85);
+  color: #fff;
+}
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(99 102 241 / 0.55) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background: linear-gradient(180deg, #6366f1, #8b5cf6, #06b6d4) border-box;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Gradient hairline that crowns each section for a premium rhythm */
+section[id] {
+  position: relative;
+}
+section[id]::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgb(99 102 241 / 0.35),
+    rgb(139 92 246 / 0.35),
+    rgb(6 182 212 / 0.35),
+    transparent
+  );
+  pointer-events: none;
+}

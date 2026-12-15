@@ -19,24 +19,24 @@ import {
 
 // Cycling titles for the animated designation line
 const TITLES = [
-  "Frontend Developer",
-  "Full Stack Developer",
-  "React Developer",
+  "Full-Stack Developer",
+  "SaaS Product Builder",
+  "AI-Powered Web Developer",
   "Next.js Developer",
 ];
 
 // Floating mini info cards beside the profile photo (verified facts only)
 const MINI_CARDS = [
   {
-    title: "5 Live Projects",
-    subtitle: "Built & deployed",
+    title: "2 Live SaaS Products",
+    subtitle: "GasHisab · Chamber Serial",
     Icon: CodeBracketIcon,
     className: "-left-10 top-24 z-10 lg:-left-16",
     delay: "0s",
   },
   {
-    title: "React · Next.js",
-    subtitle: "Frontend → Backend",
+    title: "Bangla AI Assistant",
+    subtitle: "Built into GasHisab",
     Icon: ServerIcon,
     className: "-right-8 bottom-20 z-10 lg:-right-14",
     delay: "3s",
@@ -205,7 +205,7 @@ export default function Hero() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75 motion-reduce:animate-none"></span>
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
               </span>
-              Currently Learning &amp; Building
+              Building SaaS for Bangladesh Businesses
             </div>
 
             {/* 2. Professional Heading */}
@@ -283,6 +283,19 @@ export default function Hero() {
                 <code className="font-semibold">src/data/portfolioData.ts</code>.
               </div>
             )}
+
+
+            {/* Core stack chips */}
+            <ul aria-label="Core stack" className="hero-rise mt-7 flex flex-wrap gap-2" style={{ animationDelay: "600ms" }}>
+              {["React", "Next.js", "TypeScript", "Node.js", "MongoDB", "Tailwind CSS", "AI Integration"].map((tech) => (
+                <li
+                  key={tech}
+                  className="rounded-full border border-indigo-200/80 bg-white/70 px-3 py-1 text-xs font-semibold text-indigo-700 shadow-2xs backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-indigo-400 hover:shadow-[0_0_16px_-6px_rgba(99,102,241,0.6)] motion-reduce:transform-none dark:border-indigo-500/30 dark:bg-zinc-900/70 dark:text-indigo-300 dark:hover:border-indigo-400"
+                >
+                  {tech}
+                </li>
+              ))}
+            </ul>
 
             {/* 5. Social Media Links (Only displayed if valid URLs are provided) */}
             {activeSocials.length > 0 && (
