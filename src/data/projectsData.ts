@@ -91,36 +91,4 @@ export const projects: Project[] = [
       details: "",
     },
   },
-  {
-    id: "pioneer-bank",
-    title: "Pioneer Bank",
-    category: "Banking Interface",
-    description: "A banking interface built for frontend practice.",
-    imageUrl: "", // e.g. "/projects/pioneer-bank.png"
-    imageAlt: "Preview of the Pioneer Bank interface",
-    accent: "indigo",
-    // TODO: confirm the real stack used by Pioneer Bank
-    tech: ["html", "css", "javascript"],
-    links: {
-      live: "",
-      github: "",
-      details: "",
-    },
-  },
-  {
-    id: "pin-matcher",
-    title: "Pin Matcher",
-    category: "JavaScript App",
-    description: "A JavaScript-based PIN matching application.",
-    imageUrl: "", // e.g. "/projects/pin-matcher.png"
-    imageAlt: "Preview of the Pin Matcher application",
-    accent: "violet",
-    // TODO: confirm the real stack used by Pin Matcher
-    tech: ["javascript", "html", "css"],
-    links: {
-      live: "",
-      github: "",
-      details: "",
-    },
-  },
 ];

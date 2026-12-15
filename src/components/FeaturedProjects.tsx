@@ -16,11 +16,10 @@ import { projects, type Project } from "@/data/projects";
  * unknown ids fall back to indigo.
  */
 const PROJECT_RGB: Record<string, string> = {
+  gashisab: "192 38 211", // fuchsia
+  "chamber-serial-lite": "14 165 233", // sky
   bazardor: "16 185 129", // emerald
   fitlog: "34 211 238", // cyan
-  "school-app": "59 130 246", // blue
-  "pioneer-bank": "99 102 241", // indigo
-  "pin-matcher": "217 70 239", // fuchsia
 };
 
 function ProjectPreview({ project }: { project: Project }) {

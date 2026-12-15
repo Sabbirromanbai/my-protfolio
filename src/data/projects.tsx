@@ -73,6 +73,76 @@ const tech = {
 
 export const projects: Project[] = [
   {
+    id: "gashisab",
+    title: "GasHisab",
+    eyebrow: "SaaS · LPG Dealer Management",
+    description:
+      "A Bangladesh-focused LPG dealer management SaaS — customer, stock, sales and due hisab, refill workflow, dashboard analytics, and a Bangla AI assistant that understands dealer commands.",
+    longDescription:
+      "Complete digital hisab for LPG dealers: stock, sales, customer dues, refill tracking, reports — plus a Bangla AI assistant.",
+    image: "/projects/gashisab.svg",
+    imageAlt: "GasHisab LPG dealer management dashboard preview",
+    accent: "from-violet-500 via-fuchsia-500 to-orange-400",
+    technologies: [tech.next, tech.react, tech.ts, tech.tailwind, tech.node, tech.mongo, tech.api],
+    liveUrl: "https://gashisab-web.sabbirbai811.workers.dev/",
+    githubUrl: "https://github.com/Sabbirromanbai/GasHisab-client",
+    featured: true,
+    status: "Live SaaS product",
+    overview:
+      "GasHisab is a SaaS built for LPG dealers in Bangladesh. It replaces the paper khata with customer management, cylinder stock tracking, sales and due hisab, a refill workflow for empties going to the plant, and profit reports — designed so non-technical dealers can use it without training. A Bangla AI assistant inside the dashboard understands spoken/typed commands and helps enter hisab.",
+    features: [
+      "Customer, stock, sales and due (baki) hisab in one dashboard.",
+      "Refill workflow tracking empty cylinders to the plant and back.",
+      "Bangla AI assistant — say or type in Bangla, it helps enter the hisab.",
+      "Daily sales, expense and profit reports.",
+      "Subscription billing with a free first month for new dealers.",
+      "Simple Bangla-friendly UI usable without training.",
+    ],
+    challenges: [
+      "Modelling the real LPG refill workflow (empties to plant) instead of normal purchase/sale.",
+      "Keeping money exact with integer poisha and never overwriting historical prices.",
+      "Making the UI simple enough for non-technical dealers while keeping full accounting power.",
+    ],
+    improvements: [
+      "Multi-godown (warehouse) support.",
+      "WhatsApp reminders for customer dues.",
+    ],
+  },
+  {
+    id: "chamber-serial-lite",
+    title: "Doctor's Chamber — Chamber Serial Lite",
+    eyebrow: "SaaS · Patient Serial Queue",
+    description:
+      "A live patient serial queue app for doctor chambers in Bangladesh — patients scan a per-chamber QR code and watch their serial live, no login needed.",
+    longDescription:
+      "Per-chamber QR, live serial view for patients without login, and a role-based dashboard for chamber staff.",
+    image: "/projects/chamber-serial-lite.svg",
+    imageAlt: "Chamber Serial Lite patient serial queue preview",
+    accent: "from-cyan-400 via-sky-500 to-violet-500",
+    technologies: [tech.next, tech.react, tech.ts, tech.tailwind, tech.api],
+    liveUrl: "https://chamber-serial-lite.sabbirbai811.workers.dev",
+    githubUrl: "https://github.com/Sabbirromanbai/chamber-serial-lite",
+    featured: true,
+    status: "Live SaaS product",
+    overview:
+      "Chamber Serial Lite helps doctor chambers in Bangladesh manage patient serials digitally. Each chamber gets its own QR code; patients scan it and see their live serial position from their phone without any login, while reception staff manage the queue from a role-based dashboard.",
+    features: [
+      "Per-chamber QR code — patients view live serial without login.",
+      "Role-based dashboard: Super Admin, Owner, Staff/Receptionist, Doctor view.",
+      "Live queue updates so patients know when their turn is near.",
+      "Subscription billing with automatic expiry blocking and days-left banner.",
+      "Manual bKash/Nagad/Rocket payment claims with admin approval.",
+    ],
+    challenges: [
+      "Keeping the patient view login-free yet scoped to the right chamber via QR.",
+      "Enforcing four different roles securely on the server side.",
+    ],
+    improvements: [
+      "SMS/WhatsApp serial notifications for patients.",
+      "Appointment booking alongside walk-in serials.",
+    ],
+  },
+  {
     id: "pizzabari",
     title: "Pizzabari (PizzaHub)",
     eyebrow: "Food Ordering Platform",
@@ -209,72 +279,6 @@ export const projects: Project[] = [
       "Add a weekly progress view with saved session history.",
       "Support filtering workouts by muscle group or equipment.",
       "Introduce an account system so plans sync across devices.",
-    ],
-  },
-  {
-    id: "school-app",
-    title: "School App",
-    eyebrow: "Landing Page · Smart Education System",
-    description:
-      "A modern school website landing page, built purely with HTML, CSS, and JavaScript DOM skills.",
-    longDescription:
-      "EdurLab is a smart education system landing page covering institution features, facilities, and statistics with a polished presentation.",
-    image: "/projects/school-app.png",
-    imageAlt: "School App (EdurLab) landing page hero in Bangla with dashboard preview",
-    accent: "from-blue-500 via-cyan-500 to-teal-400",
-    technologies: [tech.html, tech.css, tech.js, tech.git, tech.vscode],
-    liveUrl: "https://school-app-one-orpin.vercel.app/",
-    githubUrl: "https://github.com/Sabbirromanbai/school-app",
-    status: "Live project",
-    overview:
-      "A static landing page for a fictional smart school management system, deployed on Vercel. It was built without any framework to sharpen core HTML, CSS, and JavaScript DOM manipulation and animation skills.",
-    features: [
-      "Clean, modern landing page for a school management system.",
-      "Bangla content presentation.",
-      "Interactive sections built with vanilla JavaScript.",
-      "Responsive layout for phones, tablets, and desktops.",
-    ],
-    challenges: [
-      "Building polished layouts and interactions without a framework or utility library.",
-      "Animating section reveals with plain CSS transitions triggered by JavaScript.",
-    ],
-    improvements: [
-      "Rebuild sections as reusable React components.",
-      "Add a contact form with client-side validation.",
-      "Improve image optimisation and add lazy loading.",
-    ],
-  },
-  {
-    id: "pioneer-bank",
-    title: "Pioneer Bank",
-    eyebrow: "Practice · Banking UI",
-    description:
-      "A beginner-friendly banking interface created to practise DOM manipulation and interactive UI logic.",
-    longDescription:
-      "Practise event handling, balance calculations, and updating interface content in response to user actions.",
-    image: "/projects/pioneer-bank.png",
-    imageAlt: "Pioneer Bank login page with Email Address and password fields",
-    accent: "from-blue-500 via-indigo-500 to-violet-500",
-    technologies: [tech.html, tech.css, tech.js, tech.git, tech.vscode],
-    liveUrl: "https://sabbirromanbai.github.io/pioneer-bank/",
-    githubUrl: "https://github.com/Sabbirromanbai/pioneer-bank",
-    status: "Live project",
-    overview:
-      "A simple banking interface deployed via GitHub Pages. It demonstrates login handling, deposit and withdraw flows, and balance calculations — driven entirely by DOM manipulation and event handling.",
-    features: [
-      "Login flow with email and password entry.",
-      "Deposit and withdraw actions updating balances instantly.",
-      "Calculated totals rendered dynamically to the page.",
-      "Interactive UI driven by event handling and form data (ideal for practice).",
-    ],
-    challenges: [
-      "Keeping displayed balance values consistent as transactions accumulate.",
-      "Validating form input without any library before acting on it.",
-    ],
-    improvements: [
-      "Add transaction history persistence.",
-      "Introduce distinct user accounts.",
-      "Improve form validation feedback with inline error styles.",
     ],
   },
 ];
