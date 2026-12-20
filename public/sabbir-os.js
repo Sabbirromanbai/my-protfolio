@@ -137,7 +137,7 @@ var SKILLS={
     {name:'TypeScript',short:'TypeScript',icon:'typescript',color:'#5eb1ff',level:82,tier:'STRONG',desc:'Type-safe code that catches bugs before users do. No careless any — clean types, clean product.',proof:'StockPilot Pro · NovaAdmin'},
     {name:'Tailwind + DaisyUI',short:'Tailwind',icon:'tailwindcss',sub:['daisyui'],color:'#2dd4bf',level:90,tier:'EXPERT',desc:'Premium, colourful, mobile-first design at speed. Beauty first — impress at first sight.',proof:'HaatBazaar · CareNova · This portfolio'},
     {name:'Framer Motion',short:'Motion',icon:'framer',color:'#fb7185',level:80,tier:'STRONG',desc:'Animation with feeling — sliders, page transitions and micro-interactions that make products alive.',proof:'NovaAdmin · HaatBazaar · Sabbir OS'},
-    {name:'HTML · CSS · JavaScript',short:'JavaScript',icon:'javascript',sub:['html5','css'],color:'#f5c86b',level:92,tier:'EXPERT',desc:'Where it all started at age 22. The foundation under everything — I know the browser deeply.',proof:'Every product I have shipped'}
+    {name:'HTML · CSS · JavaScript',short:'JavaScript',icon:'javascript',sub:['html5','css'],color:'#f5c86b',level:92,tier:'EXPERT',desc:'Where it all started in 2021. The foundation under everything — I know the browser deeply.',proof:'Every product I have shipped'}
   ],
   backend:[
     {name:'Node.js / Express',short:'Node.js',icon:'nodedotjs',sub:['express'],color:'#8ee06a',level:85,tier:'ADVANCED',desc:'APIs and server logic for real businesses — orders, ledgers, roles and reports that must never break.',proof:'GasHisab · Chamber Serial Lite'},
@@ -157,16 +157,16 @@ var SKILLS={
 var SKILL_MODES={frontend:'FRONTEND ENGINE',backend:'BACKEND ENGINE',ai:'AI + PRODUCT ENGINE'};
 var TOOLS=['React','Next.js','TypeScript','Tailwind','Node.js','Express','MongoDB','PostgreSQL','NestJS','Flutter','Stripe','Better Auth','JWT','Framer Motion','Figma','Cloudflare','GitHub','REST APIs'];
 var JOURNEY=[
-  {ver:'v1.0',date:'2023',phase:'THE START',color:'#5eb1ff',
+  {ver:'v1.0',date:'2021',phase:'FIRST CODE',color:'#2dd4bf',
+   title:'Started programming in 2021 — JavaScript first',
+   desc:'Programming journey started in <b>2021</b>, self-taught from zero: <b>HTML, CSS, JavaScript</b>, then React, Next.js, Node and databases. I learned by building real things for real people — like <b>Mess Manager</b>, which still runs our mess hisab every single day.',
+   tags:['Since 2021','JavaScript first','Self-taught','Build to learn'],stat:'2021',statLabel:'CODING<br>STARTED',
+   imgs:[{src:'/assets/journey/coding.jpg',label:'Learning JavaScript — first code since 2021'},{src:'/assets/products/messmanager.jpg',label:'Mess Manager — built for our real mess'},{src:'/assets/products/messmanager-2.jpg',label:'Daily meal board'},{src:'/assets/products/messmanager-3.jpg',portrait:true,label:'Meal board · mobile'}]},
+  {ver:'v1.1',date:'2023',phase:'THE START',color:'#5eb1ff',
    title:'HSC done — Humanities',
    desc:'No CSE degree, no shortcut. A <b>humanities student from Bangladesh</b> who decided one thing clearly: I will build products, not wait for permission. Kachalong Government College is where the road begins.',
    tags:['Humanities','Bangladesh','No shortcut','Big dream'],stat:'2023',statLabel:'HSC DONE<br>HUMANITIES',
    imgs:[{src:'/assets/journey/college.jpg',label:'কাচালং সরকারি কলেজ — Kachalong Government College'}]},
-  {ver:'v1.1',date:'AGE 22',phase:'FIRST CODE',color:'#2dd4bf',
-   title:'Started programming — JavaScript first',
-   desc:'Self-taught from zero: <b>HTML, CSS, JavaScript</b>, then React, Next.js, Node and databases. I learned by building real things for real people — like <b>Mess Manager</b>, which still runs our mess hisab every single day.',
-   tags:['JavaScript first','Self-taught','Build to learn','Mess Manager'],stat:'22',statLabel:'AGE WHEN<br>CODING STARTED',
-   imgs:[{src:'/assets/journey/coding.jpg',label:'Learning JavaScript — first code'},{src:'/assets/products/messmanager.jpg',label:'Mess Manager — built for our real mess'},{src:'/assets/products/messmanager-2.jpg',label:'Daily meal board'},{src:'/assets/products/messmanager-3.jpg',portrait:true,label:'Meal board · mobile'}]},
   {ver:'v2.0',date:'BUILD MODE',phase:'REAL PRODUCTS',color:'#c8f169',
    title:'Shipped products for real businesses',
    desc:'<b>GasHisab</b> for LPG dealers, <b>Chamber Serial Lite</b> for doctor chambers, <b>CareNova</b> with AI + Stripe payments. Each one taught me what tutorials never teach: real users, real problems, real hisab that must never break.',

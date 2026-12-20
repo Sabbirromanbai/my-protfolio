@@ -69,7 +69,7 @@ export const timelineData: TimelineItem[] = [
     imageAlt: "Kachalong Government College crest",
     points: [
       "Completed higher secondary education in the Humanities group.",
-      "Started the self-taught programming journey after HSC.",
+      "Programming journey started in 2021, alongside studies.",
     ],
   },
 
@@ -78,9 +78,9 @@ export const timelineData: TimelineItem[] = [
     id: "webdev-start",
     category: "learning",
     badge: "Self-Learning",
-    title: "Started Web Development",
+    title: "Started Programming — Web Development",
     organisation: "Self-Taught — Online Resources",
-    period: "2024 – Present",
+    period: "2021 – Present",
     current: true,
     subtitle: "Aspiring Full-Stack Developer",
     imageUrl: "/webdevelopment.jpeg",
