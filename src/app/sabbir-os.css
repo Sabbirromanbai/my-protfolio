@@ -1332,3 +1332,33 @@ body.light .hero-pill{background:rgba(255,255,255,.72)}
   .slide img{transform:none;transition:none!important}
 }
 .slide.leaving{opacity:1;z-index:1;transition:none}
+
+/* ---------- Entrance intro (max ~1.6s, CSS auto-dismiss even if JS fails) ---------- */
+#intro{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;overflow:hidden;background:radial-gradient(900px 560px at 82% -10%,rgba(200,241,105,.20),transparent 60%),radial-gradient(760px 520px at 8% 108%,rgba(45,212,191,.18),transparent 60%),linear-gradient(160deg,#0b111d,#070b12 62%);animation:intro-out .45s cubic-bezier(.7,0,.2,1) 1.18s forwards;cursor:pointer}
+@keyframes intro-out{to{opacity:0;transform:translateY(-4%) scale(1.015);visibility:hidden;pointer-events:none}}
+#intro.done{animation:none;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-4%);transition:opacity .35s ease,transform .35s ease,visibility .35s}
+.intro-aurora{position:absolute;width:72vmax;height:72vmax;border-radius:50%;filter:blur(70px);opacity:.45;-webkit-mask-image:radial-gradient(circle,#000 30%,transparent 68%);mask-image:radial-gradient(circle,#000 30%,transparent 68%);background:conic-gradient(from 0deg,rgba(200,241,105,.35),rgba(45,212,191,.30),rgba(94,177,255,.28),rgba(251,113,133,.22),rgba(200,241,105,.35));animation:intro-spin 2.4s linear infinite,intro-aurora-in 1s ease both}
+@keyframes intro-spin{to{rotate:360deg}}
+@keyframes intro-aurora-in{from{opacity:0;scale:.7}to{opacity:.45;scale:1}}
+.intro-core{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:24px;max-width:92vw}
+.intro-photo{width:104px;height:104px;border-radius:50%;padding:3px;background:conic-gradient(from 210deg,var(--lime),var(--teal),var(--sky),var(--rose),var(--lime));box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 10px rgba(200,241,105,.07);animation:intro-photo-in .75s cubic-bezier(.2,1.4,.3,1) both}
+.intro-photo img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+@keyframes intro-photo-in{from{opacity:0;transform:scale(.55) translateY(26px);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+.intro-name{margin-top:22px;font-family:"Bricolage Grotesque",Manrope,sans-serif;font-weight:800;font-size:clamp(40px,9vw,72px);letter-spacing:.04em;line-height:1;color:#eef4ff;display:flex}
+.intro-name span{display:inline-block;animation:intro-letter .6s cubic-bezier(.2,1.3,.3,1) both}
+.intro-name .intro-os{background:linear-gradient(92deg,var(--lime),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes intro-letter{from{opacity:0;transform:translateY(34px) rotateX(70deg);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+.intro-tag{margin:14px 0 0;color:#93a5bf;font-weight:700;font-size:clamp(13px,3.4vw,16px);letter-spacing:.14em;text-transform:uppercase;animation:intro-fade .6s ease .62s both}
+.intro-line{margin-top:26px;width:min(260px,64vw);height:4px;border-radius:99px;background:rgba(238,244,255,.14);overflow:hidden;animation:intro-fade .4s ease .5s both}
+.intro-line i{display:block;height:100%;width:100%;border-radius:99px;background:linear-gradient(90deg,var(--lime),var(--teal),var(--sky));transform-origin:left;animation:intro-load 1.05s cubic-bezier(.65,0,.25,1) .12s both}
+@keyframes intro-load{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.intro-skip{margin:16px 0 0;color:#647b99;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;animation:intro-fade .6s ease .9s both}
+@keyframes intro-fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+/* Hero staggered entrance once intro finishes (JS adds .intro-done; no-JS = normal hero) */
+html.intro-done .view.on .hero-main{animation:hero-in .8s cubic-bezier(.2,.8,.25,1) both}
+html.intro-done .view.on .term{animation:hero-in .8s cubic-bezier(.2,.8,.25,1) .12s both}
+html.intro-done .view.on .kpis>*{animation:hero-in .7s cubic-bezier(.2,.8,.25,1) both}
+html.intro-done .view.on .kpis>*:nth-child(2){animation-delay:.08s}
+html.intro-done .view.on .kpis>*:nth-child(3){animation-delay:.16s}
+html.intro-done .view.on .kpis>*:nth-child(4){animation-delay:.24s}
+@media (prefers-reduced-motion:reduce){#intro{display:none!important}}

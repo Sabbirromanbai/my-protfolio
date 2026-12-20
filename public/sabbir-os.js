@@ -1,3 +1,18 @@
+/* ---------- Entrance intro: tap to skip, ~1.6s max ---------- */
+(function(){
+  var el=document.getElementById('intro'); if(!el) return;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){el.remove();return;}
+  var done=false;
+  function finish(){
+    if(done) return; done=true;
+    el.classList.add('done');
+    document.documentElement.classList.add('intro-done');
+    setTimeout(function(){el.remove();},420);
+  }
+  el.addEventListener('pointerdown',finish);
+  setTimeout(finish,1250);
+})();
+
 
 var $=function(s){return document.querySelector(s)}, $$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
 
