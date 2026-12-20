@@ -1,54 +1,35 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import Navbar from "@/components/Navbar";
-import "./globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import "./sabbir-os.css";
 
 export const metadata: Metadata = {
-  title: "Portfolio | Developer Portfolio",
-  description: "Personal Developer Portfolio showcasing modern web development projects, skills, and experience.",
+  metadataBase: new URL("https://my-protfolio-bice-chi.vercel.app"),
+  title: "Md. Sabbir Hossen (Sabbir Roman) — Full-Stack Developer & SaaS Builder",
+  description:
+    "Portfolio of Md. Sabbir Hossen (Sabbir Roman), a full-stack web developer and SaaS builder from Bangladesh working with React, Next.js, TypeScript, Node.js and MongoDB. Creator of GasHisab, Chamber Serial Lite and StockPilot Pro. Open to remote work.",
+  keywords: ["Sabbir Roman","Md Sabbir Hossen","full-stack developer","Next.js","React","TypeScript","SaaS","Bangladesh","GasHisab"],
+  authors: [{ name: "Md. Sabbir Hossen" }],
+  openGraph: {
+    title: "Md. Sabbir Hossen (Sabbir Roman) — Full-Stack Developer & SaaS Builder",
+    description: "SABBIR OS — a SaaS-dashboard portfolio: 12 real products, skills, journey and contact. Open to remote work.",
+    type: "website",
+    images: ["/assets/sabbir.jpg"],
+  },
+  twitter: { card: "summary_large_image", images: ["/assets/sabbir.jpg"] },
+  icons: { icon: "/assets/sabbir.jpg" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en"
-      suppressHydrationWarning
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
+    <html lang="en" suppressHydrationWarning>
       <head>
-        {/* Anti-FOUC theme detection script runs synchronously before paint */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              (function() {
-                try {
-                  var saved = localStorage.getItem('theme');
-                  var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-                  if (saved === 'dark' || (!saved && prefersDark)) {
-                    document.documentElement.classList.add('dark');
-                  } else {
-                    document.documentElement.classList.remove('dark');
-                  }
-                } catch (e) {}
-              })();
-            `,
-          }}
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap"
+          rel="stylesheet"
         />
       </head>
-      <body className="min-h-full flex flex-col bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100 transition-colors duration-200">
-        <Navbar />
-        <main className="flex-1">{children}</main>
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
