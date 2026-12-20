@@ -915,28 +915,28 @@ h1 .hl{background:linear-gradient(92deg,var(--lime),var(--teal),var(--sky),var(-
   background:conic-gradient(from var(--a,0deg),var(--lime),var(--teal),var(--violet),var(--gold),var(--lime));
   animation:ring-spin 7s linear infinite;box-shadow:0 34px 66px rgba(0,0,0,.5)}
 .hire-photo-in{position:relative;height:100%;border-radius:23px;overflow:hidden;background:#0b1420}
-.hire-photo-in img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 13%;
-  transform:scale(1.03);transition:transform 1.4s cubic-bezier(.2,.8,.25,1)}
+.hire-photo-in img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 6%;
+  transform:scale(1.0);transition:transform 1.4s cubic-bezier(.2,.8,.25,1)}
 .hire-hero:hover .hire-photo-in img{transform:scale(1.12) rotate(.6deg)}
 .hire-photo-in::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 42%,rgba(4,10,20,.92) 94%)}
 .hire-photo-cap{position:absolute;left:20px;right:20px;bottom:18px;z-index:2;color:#fff}
 .hire-photo-cap b{font-family:"Bricolage Grotesque";font-size:25px;display:block;line-height:1.1}
 .hire-photo-cap span{font-family:"JetBrains Mono";font-size:10.5px;letter-spacing:.14em;color:var(--lime)}
-.hire-shot{position:absolute;z-index:3;width:47%;margin:0;border-radius:16px;overflow:hidden;background:#0b1420;
+.hire-shot{position:absolute;z-index:3;width:38%;margin:0;border-radius:16px;overflow:hidden;background:#0b1420;
   border:1px solid rgba(255,255,255,.28);box-shadow:0 26px 50px rgba(0,0,0,.55)}
 .hire-shot img{width:100%;height:104px;object-fit:cover;object-position:top center;display:block}
 .hire-shot figcaption{font-family:"JetBrains Mono";font-size:9px;font-weight:700;letter-spacing:.12em;color:#dbeafe;
   padding:8px 11px;background:rgba(8,15,28,.94);display:flex;align-items:center;gap:7px}
 .hire-shot figcaption::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 10px var(--teal);flex:none}
-.hire-shot.a{left:-4px;top:34px;transform:rotate(-5deg);animation:hire-float-a 5.2s ease-in-out infinite}
-.hire-shot.b{right:-4px;bottom:52px;transform:rotate(4deg);animation:hire-float-b 6s ease-in-out infinite}
+.hire-shot.a{left:-6px;bottom:96px;top:auto;transform:rotate(-5deg);animation:hire-float-a 5.2s ease-in-out infinite}
+.hire-shot.b{right:-6px;bottom:44px;transform:rotate(4deg);animation:hire-float-b 6s ease-in-out infinite}
 @keyframes hire-float-a{0%,100%{transform:rotate(-5deg) translateY(0)}50%{transform:rotate(-3.4deg) translateY(-13px)}}
 @keyframes hire-float-b{0%,100%{transform:rotate(4deg) translateY(0)}50%{transform:rotate(2.6deg) translateY(-11px)}}
 .hire-chip{position:absolute;z-index:4;display:flex;align-items:center;gap:8px;background:rgba(8,15,28,.84);backdrop-filter:blur(10px);
   border:1px solid rgba(255,255,255,.24);color:#eef4ff;font-size:12px;font-weight:800;padding:10px 14px;border-radius:99px;
   box-shadow:0 16px 34px rgba(0,0,0,.45)}
 .hire-chip i{color:var(--gold);font-style:normal}
-.hire-chip.a{right:2px;top:8px;animation:floaty 4.6s ease-in-out infinite}
+.hire-chip.a{right:2px;bottom:150px;top:auto;animation:floaty 4.6s ease-in-out infinite}
 .hire-chip.b{left:0;bottom:8px;animation:floaty 5.6s ease-in-out infinite reverse}
 /* services marquee */
 .hire-marquee{overflow:hidden;border:1px solid var(--line);border-radius:15px;background:var(--panel);margin-bottom:16px;
@@ -1105,9 +1105,9 @@ h1 .hl{background:linear-gradient(92deg,var(--lime),var(--teal),var(--sky),var(-
 @media (max-width:560px){
   .hire-visual{min-height:400px}
   .hire-photo{inset:0 7% 40px 7%}
-  .hire-shot{width:52%}
+  .hire-shot{width:44%}
   .hire-shot img{height:82px}
-  .hire-shot.a{left:0;top:26px}
+  .hire-shot.a{left:0;bottom:104px;top:auto}
   .hire-shot.b{right:0;bottom:64px}
   .hire-chip{font-size:11px;padding:8px 11px}
   .hire-proof{grid-template-columns:repeat(3,1fr);gap:8px}
