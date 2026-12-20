@@ -1122,7 +1122,7 @@ if(FINE&&!REDUCED){
       c:COLS[(Math.random()*COLS.length)|0],a:.25+Math.random()*.55};
   }
   size();
-  var N=Math.max(36,Math.min(84,Math.round(W/13)));
+  var N=Math.max(22,Math.min(48,Math.round(W/20))); /* v12 lightweight */
   for(var i=0;i<N;i++)dots.push(spawn(true));
   addEventListener('resize',size);
   (function draw(now){
@@ -1137,7 +1137,7 @@ if(FINE&&!REDUCED){
       var tw=.55+.45*Math.sin(t*2.2+d.ph*3);
       ctx.beginPath();
       ctx.fillStyle='rgba('+d.c+','+(d.a*tw).toFixed(3)+')';
-      ctx.shadowColor='rgba('+d.c+',.9)';ctx.shadowBlur=9;
+      ctx.shadowColor='rgba('+d.c+',.7)';ctx.shadowBlur=5;
       ctx.arc(d.x,d.y,d.r,0,6.283);ctx.fill();
     }
     ctx.shadowBlur=0;
