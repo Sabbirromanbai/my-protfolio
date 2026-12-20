@@ -1,4 +1,4 @@
-/* ---------- Entrance intro: tap to skip, ~1.6s max ---------- */
+/* ---------- Entrance intro: tap to skip, ~2.8s max ---------- */
 (function(){
   var el=document.getElementById('intro'); if(!el) return;
   if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){el.remove();return;}
@@ -7,10 +7,10 @@
     if(done) return; done=true;
     el.classList.add('done');
     document.documentElement.classList.add('intro-done');
-    setTimeout(function(){el.remove();},420);
+    setTimeout(function(){el.remove();},620);
   }
   el.addEventListener('pointerdown',finish);
-  setTimeout(finish,1250);
+  setTimeout(finish,2350);
 })();
 
 
@@ -158,9 +158,9 @@ var SKILL_MODES={frontend:'FRONTEND ENGINE',backend:'BACKEND ENGINE',ai:'AI + PR
 var TOOLS=['React','Next.js','TypeScript','Tailwind','Node.js','Express','MongoDB','PostgreSQL','NestJS','Flutter','Stripe','Better Auth','JWT','Framer Motion','Figma','Cloudflare','GitHub','REST APIs'];
 var JOURNEY=[
   {ver:'v1.0',date:'2023',phase:'THE START',color:'#5eb1ff',
-   title:'HSC done — Humanities, GPA 3.50',
+   title:'HSC done — Humanities',
    desc:'No CSE degree, no shortcut. A <b>humanities student from Bangladesh</b> who decided one thing clearly: I will build products, not wait for permission. Kachalong Government College is where the road begins.',
-   tags:['Humanities','Bangladesh','No shortcut','Big dream'],stat:'3.50',statLabel:'HSC GPA<br>HUMANITIES · 2023',
+   tags:['Humanities','Bangladesh','No shortcut','Big dream'],stat:'2023',statLabel:'HSC DONE<br>HUMANITIES',
    imgs:[{src:'/assets/journey/college.jpg',label:'কাচালং সরকারি কলেজ — Kachalong Government College'}]},
   {ver:'v1.1',date:'AGE 22',phase:'FIRST CODE',color:'#2dd4bf',
    title:'Started programming — JavaScript first',

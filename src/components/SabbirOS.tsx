@@ -11,9 +11,9 @@ export default function SabbirOS() {
           <div className="intro-photo"><img src="/assets/sabbir.jpg" alt="" /></div>
           <div className="intro-name" aria-hidden="true">
             {"SABBIR".split("").map((c, i) => (
-              <span key={i} style={{ animationDelay: `${0.18 + i * 0.055}s` }}>{c}</span>
+              <span key={i} style={{ animationDelay: `${0.35 + i * 0.09}s` }}>{c}</span>
             ))}
-            <span className="intro-os" style={{ animationDelay: "0.55s" }}>&nbsp;OS</span>
+            <span className="intro-os" style={{ animationDelay: "1.05s" }}>&nbsp;OS</span>
           </div>
           <p className="intro-tag">Full-Stack Developer · SaaS Builder</p>
           <div className="intro-line"><i /></div>

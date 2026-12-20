@@ -69,7 +69,7 @@ export const timelineData: TimelineItem[] = [
     imageAlt: "Kachalong Government College crest",
     points: [
       "Completed higher secondary education in the Humanities group.",
-      "Achieved GPA 3.50 out of 5.00.",
+      "Started the self-taught programming journey after HSC.",
     ],
   },
 
