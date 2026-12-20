@@ -1103,13 +1103,16 @@ h1 .hl{background:linear-gradient(92deg,var(--lime),var(--teal),var(--sky),var(-
   .hire-final{padding:36px 20px}
 }
 @media (max-width:560px){
-  .hire-visual{min-height:400px}
-  .hire-photo{inset:0 7% 40px 7%}
-  .hire-shot{width:44%}
-  .hire-shot img{height:82px}
-  .hire-shot.a{left:0;bottom:104px;top:auto}
-  .hire-shot.b{right:0;bottom:64px}
-  .hire-chip{font-size:11px;padding:8px 11px}
+  .hire-visual{min-height:430px}
+  .hire-photo{inset:34px 10% 44px 10%}
+  .hire-shot{width:33%;border-radius:13px}
+  .hire-shot img{height:60px}
+  .hire-shot figcaption{font-size:7.5px;padding:6px 8px;letter-spacing:.08em}
+  .hire-shot.a{left:0;right:auto;top:0;bottom:auto}
+  .hire-shot.b{right:0;left:auto;top:0;bottom:auto}
+  .hire-chip{font-size:10.5px;padding:7px 10px;max-width:46%}
+  .hire-chip.a{right:0;left:auto;top:auto;bottom:8px;white-space:nowrap;max-width:none;font-size:10px}
+  .hire-chip.b{left:0;right:auto;bottom:8px}
   .hire-proof{grid-template-columns:repeat(3,1fr);gap:8px}
   .hire-proof div{padding:12px 10px}
   .hire-proof b{font-size:23px}
