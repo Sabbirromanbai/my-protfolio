@@ -1306,3 +1306,26 @@ body.light .hero-pill{background:rgba(255,255,255,.72)}
   .hero-text .salam,.hero-text .role,.hero-text .hero-cta,.hero-text .hero-meta,.hero-text .hero-pills{animation:none!important}
   #heroFx{display:none}
 }
+
+/* ============ v11 — product slider: calm crossfade, no seam fighting ============ */
+.slider-track{display:block;position:relative;height:100%;transition:none!important;transform:none!important;will-change:auto}
+.slide{position:absolute;inset:0;flex:none;opacity:0;z-index:1;pointer-events:none;transition:opacity .65s ease}
+.slide.on{opacity:1;z-index:2;pointer-events:auto}
+.slide img{transform:scale(1.035);transition:transform 5.6s cubic-bezier(.22,1,.36,1)!important}
+.slide.on img{transform:scale(1.005)}
+.slide.portrait img{object-fit:cover;object-position:top center}
+.slide figcaption{left:12px;bottom:12px;max-width:calc(100% - 132px);padding:6px 10px;font-size:9.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transform:none;opacity:1;transition:none}
+.slider .shot-dots{right:12px;bottom:14px}
+.shot-frame::after{background:linear-gradient(180deg,transparent 80%,rgba(4,10,20,.34))}
+.slide-btn{width:32px;height:32px;min-height:32px;background:rgba(8,15,28,.5)}
+.slide-btn.prev{left:8px}.slide-btn.next{right:8px}
+@media (hover:none){.slide-btn{opacity:.72;width:30px;height:30px;min-height:30px}}
+@media (max-width:640px){
+  .shot-frame{aspect-ratio:16/11}
+  .sheet-shot .shot-frame{aspect-ratio:16/11}
+}
+@media (prefers-reduced-motion:reduce){
+  .slide{transition:none}
+  .slide img{transform:none;transition:none!important}
+}
+.slide.leaving{opacity:1;z-index:1;transition:none}

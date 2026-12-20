@@ -54,7 +54,7 @@ var PRODUCTS=[
    detail:'Role-based dashboards for Customers, Vendors and Admin. Customers browse and order pizzas for a chosen delivery date, vendors manage their menu and orders, and premium vendors get featured placement on the homepage through a subscription flow. Pizza mood, Deshi attitude.'},
   {id:'haatbazaar',name:'HaatBazaar',cat:'shop',catLabel:'E-COMMERCE PLATFORM',icon:'store',color:'linear-gradient(140deg,#22c55e,#f59e0b)',status:'build',statusLabel:'IN BUILD',
    shotUrl:'haatbazaar — online shop',github:GH_PROFILE,live:'',
-   slides:[{src:'/assets/products/haatbazaar.jpg',label:'Storefront'},{src:'/assets/products/haatbazaar-2.jpg',label:'Product page · mobile'},{src:'/assets/products/haatbazaar-3.jpg',label:'Deal hero'}],
+   slides:[{src:'/assets/products/haatbazaar.jpg',label:'Storefront'},{src:'/assets/products/haatbazaar-2.jpg',portrait:true,label:'Product page · mobile'},{src:'/assets/products/haatbazaar-3.jpg',label:'Deal hero'}],
    desc:'Bangladeshi e-commerce website — 58 real products, 6 categories, cart, wishlist, orders, cash on delivery + bKash. Hater jinish, ghore boshe.',
    stack:['React 19','TypeScript','Tailwind CSS 4','Drizzle ORM'],price:'COD + bKash checkout',users:'Online shoppers, Bangladesh',
    detail:'A clean, simple e-commerce platform built for Bangladeshi shoppers: search, category shelves, deal slider, product details, cart and orders — all prices in taka, no dollar confusion. ৳2,500+ order-e delivery FREE, cash on delivery or bKash.'},
@@ -72,7 +72,7 @@ var PRODUCTS=[
    detail:'A sellable product, not a demo. Clean light design in the Stripe style, no childish look, no AI-slop copy. Live on SellAnyCode marketplace with more marketplaces in review.'},
   {id:'hisab360',name:'HISAB360',cat:'app',catLabel:'BUSINESS HISAB APP',icon:'calculator',color:'linear-gradient(140deg,#34d399,#0ea5e9)',status:'live',statusLabel:'LIVE',
    shotUrl:'hisab360 — shamiti & trading hisab',github:GH_PROFILE,live:'https://web-liart-eight-62.vercel.app/',
-   slides:[{src:'/assets/products/hisab360.jpg',label:'Dashboard'},{src:'/assets/products/hisab360-2.jpg',label:'Shamiti collection'},{src:'/assets/products/hisab360-3.jpg',label:'Jahangir Trading'}],
+   slides:[{src:'/assets/products/hisab360.jpg',label:'Dashboard'},{src:'/assets/products/hisab360-2.jpg',portrait:true,label:'Shamiti collection'},{src:'/assets/products/hisab360-3.jpg',portrait:true,label:'Jahangir Trading'}],
    desc:'Simple business hisab, clear result — Shamiti collection, trading buy/sale and ledger in one app, with Groq AI voice hisab lookup in Bangla.',
    stack:['TypeScript','Tailwind CSS','Groq AI','Vercel'],price:'Live business app',users:'Shamiti members & traders',
    detail:'A real live app used daily: Shamiti member deposits and collection trend, Jahangir Trading buy/sale with weight and due tracking, and a ledger — plus a Groq-powered AI assistant with voice that finds any hisab by Bangla name. Mobile bottom-nav, built for one-thumb use.'},
@@ -96,13 +96,13 @@ var PRODUCTS=[
    detail:'Together We Make Change. Explore events, create events, join the community — with live impact numbers: 1,450+ active volunteers, 180+ events completed, 24,000+ lives impacted. Small actions, lasting impact.'},
   {id:'messmanager',name:'Mess Manager',cat:'app',catLabel:'MESS MEAL HISAB APP',icon:'utensils',color:'linear-gradient(140deg,#a3e635,#16a34a)',status:'live',statusLabel:'LIVE',
    shotUrl:'mess-manager — meal board',github:'https://github.com/Sabbirromanbai/MassManager',live:'https://massmanager-gamma.vercel.app/',
-   slides:[{src:'/assets/products/messmanager.jpg',label:'Mess dashboard'},{src:'/assets/products/messmanager-2.jpg',label:'Meal board'},{src:'/assets/products/messmanager-3.jpg',label:'Meal board · mobile'}],
+   slides:[{src:'/assets/products/messmanager.jpg',label:'Mess dashboard'},{src:'/assets/products/messmanager-2.jpg',label:'Meal board'},{src:'/assets/products/messmanager-3.jpg',portrait:true,label:'Meal board · mobile'}],
    desc:'Runs our real mess — daily meal board, bazar hisab, meal rate and member dues, all in Bangla. Manager rotates every 2 months.',
    stack:['Next.js','TypeScript','MongoDB Atlas','Better Auth'],price:'Daily mess hisab',users:'Mess members & manager',
    detail:'Built for our own mess and used every day: who ate which meal, bazar cost, monthly meal rate, advance money and dues per member. Only the current manager edits, and meal entry happens only when a person actually eats.'},
   {id:'lpgtank',name:'Delta LPG Tank',cat:'app',catLabel:'ANDROID APP · TANK STOCK',icon:'fuel',color:'linear-gradient(140deg,#fbbf24,#059669)',status:'build',statusLabel:'APK v1.8',
    shotUrl:'delta-lpg-tank — stock app',github:GH_PROFILE,live:'',
-   slides:[{src:'/assets/products/lpgtank.jpg',label:'Dashboard · dark'},{src:'/assets/products/lpgtank-2.jpg',label:'Dashboard · light'},{src:'/assets/products/lpgtank-3.jpg',label:'Quick actions'},{src:'/assets/products/lpgtank-4.jpg',label:'Stock summary'}],
+   slides:[{src:'/assets/products/lpgtank.jpg',portrait:true,label:'Dashboard · dark'},{src:'/assets/products/lpgtank-2.jpg',portrait:true,label:'Dashboard · light'},{src:'/assets/products/lpgtank-3.jpg',portrait:true,label:'Quick actions'},{src:'/assets/products/lpgtank-4.jpg',portrait:true,label:'Stock summary'}],
    desc:'Android app for LPG tank stock — dip reading to liter/kg/MT, total stock, truck unload, history and reports, with live sync.',
    stack:['HTML/CSS/JS','Android APK','Live Sync','Bangla UI'],price:'Android APK v1.8',users:'LPG tank stock team',
    detail:'Enter the dip reading and the app calculates liter, kg and MT for every tank, total stock and full-cylinder equivalent — in Bangla, dark and light mode, with quick actions for new reading, truck unload, history and reports.'}
@@ -151,7 +151,7 @@ var JOURNEY=[
    title:'Started programming — JavaScript first',
    desc:'Self-taught from zero: <b>HTML, CSS, JavaScript</b>, then React, Next.js, Node and databases. I learned by building real things for real people — like <b>Mess Manager</b>, which still runs our mess hisab every single day.',
    tags:['JavaScript first','Self-taught','Build to learn','Mess Manager'],stat:'22',statLabel:'AGE WHEN<br>CODING STARTED',
-   imgs:[{src:'/assets/products/messmanager.jpg',label:'Mess Manager — built for our real mess'},{src:'/assets/products/messmanager-2.jpg',label:'Daily meal board'},{src:'/assets/products/messmanager-3.jpg',label:'Meal board · mobile'}]},
+   imgs:[{src:'/assets/products/messmanager.jpg',label:'Mess Manager — built for our real mess'},{src:'/assets/products/messmanager-2.jpg',label:'Daily meal board'},{src:'/assets/products/messmanager-3.jpg',portrait:true,label:'Meal board · mobile'}]},
   {ver:'v2.0',date:'BUILD MODE',phase:'REAL PRODUCTS',color:'#c8f169',
    title:'Shipped products for real businesses',
    desc:'<b>GasHisab</b> for LPG dealers, <b>Chamber Serial Lite</b> for doctor chambers, <b>CareNova</b> with AI + Stripe payments. Each one taught me what tutorials never teach: real users, real problems, real hisab that must never break.',
@@ -296,7 +296,7 @@ function sliderHTML(p,eager){
     +'<span class="shot-url">'+p.shotUrl+'</span><span class="shot-live '+p.status+'">'+p.statusLabel+'</span></div>'
     +'<div class="shot-frame slider-frame"><div class="slider-track">'
     +p.slides.map(function(sl,i){
-        return '<figure class="slide"><img src="'+sl.src+'" alt="'+p.name+' real screenshot — '+sl.label+'" '+(eager&&i===0?'':'loading="lazy" ')+'decoding="async"><figcaption>'+sl.label+'</figcaption></figure>';
+        return '<figure class="slide'+(sl.portrait?' portrait':'')+'"><img src="'+sl.src+'" alt="'+p.name+' real screenshot — '+sl.label+'" '+(eager&&i===0?'':'loading="lazy" ')+'decoding="async"><figcaption>'+sl.label+'</figcaption></figure>';
       }).join('')
     +'</div>'
     +'<span class="slide-counter"><b>1</b> / '+n+'</span>'
@@ -749,7 +749,7 @@ var MISSIONS=[
   }
 
   function hireVisible(){var v=$('#view-hire');return v&&v.classList.contains('on')&&!document.hidden}
-  function progress(){
+  function progress(wait){
     bar.style.transition='none';bar.style.transform='scaleX(0)';
     if(reduced||paused||!hireVisible())return;
     requestAnimationFrame(function(){requestAnimationFrame(function(){
@@ -920,6 +920,7 @@ if(FINE&&!REDUCED){
 var sliderSeq=0;
 var REDUCED_SLIDER=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function initSliders(scope){
+  if(typeof sliderSeq!=='number'||isNaN(sliderSeq))sliderSeq=0;
   (scope||document).querySelectorAll('[data-slider]').forEach(function(el){
     if(el._sliderReady)return;el._sliderReady=true;
     var track=el.querySelector('.slider-track'),
@@ -927,8 +928,8 @@ function initSliders(scope){
         dotsWrap=el.querySelector('.shot-dots'),
         counter=el.querySelector('.slide-counter b'),
         bar=el.querySelector('.shot-progress i'),
-        n=slides.length,idx=0,timer=null,paused=false,visible=true,
-        delay=3400+((sliderSeq++)%4)*450;
+        n=slides.length,idx=0,timer=null,paused=false,visible=false,seq=sliderSeq++,
+        delay=5600+(seq%3)*800,firstWait=delay+(seq%4)*1100;
     if(n<2)return;
     for(var i=0;i<n;i++){
       var d=document.createElement('button');
@@ -939,40 +940,53 @@ function initSliders(scope){
     }
     var dots=dotsWrap.querySelectorAll('button');
     function paint(){
-      track.style.transform='translateX('+(-idx*100)+'%)';
       dots.forEach(function(d,j){d.classList.toggle('on',j===idx)});
-      slides.forEach(function(sl,j){sl.classList.toggle('on',j===idx)});
+      slides.forEach(function(sl,j){
+        var was=sl.classList.contains('on');
+        sl.classList.toggle('on',j===idx);
+        if(was&&j!==idx){sl.classList.add('leaving');setTimeout(function(){sl.classList.remove('leaving')},700)}
+        else if(j===idx)sl.classList.remove('leaving');
+      });
       if(counter)counter.textContent=idx+1;
     }
-    function progress(){
+    function progress(wait){
       if(!bar)return;
       bar.style.transition='none';bar.style.transform='scaleX(0)';
       if(REDUCED_SLIDER||paused||!visible)return;
       requestAnimationFrame(function(){requestAnimationFrame(function(){
-        bar.style.transition='transform '+delay+'ms linear';bar.style.transform='scaleX(1)';
+        bar.style.transition='transform '+(wait||delay)+'ms linear';bar.style.transform='scaleX(1)';
       })});
     }
     function go(k){idx=((k%n)+n)%n;paint();progress()}
-    function restart(){
+    function restart(wait){
       clearTimeout(timer);
       if(REDUCED_SLIDER||paused||!visible||document.hidden)return;
-      timer=setTimeout(function(){go(idx+1);restart()},delay);
+      timer=setTimeout(function(){go(idx+1);restart()},wait||delay);
     }
     function pause(){paused=true;clearTimeout(timer);if(bar){bar.style.transition='none'}}
     function resume(){paused=false;progress();restart()}
     var prev=el.querySelector('.slide-btn.prev'),next=el.querySelector('.slide-btn.next');
     if(prev)prev.addEventListener('click',function(e){e.stopPropagation();go(idx-1);restart()});
     if(next)next.addEventListener('click',function(e){e.stopPropagation();go(idx+1);restart()});
-    el.addEventListener('pointerenter',pause);
-    el.addEventListener('pointerleave',resume);
+    if(window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+      el.addEventListener('pointerenter',pause);
+      el.addEventListener('pointerleave',resume);
+    }
     el.addEventListener('focusin',pause);
     el.addEventListener('focusout',resume);
     if('IntersectionObserver' in window){
       new IntersectionObserver(function(en){
-        visible=en[0].isIntersecting;
-        if(visible){progress();restart()}else clearTimeout(timer);
-      },{threshold:.25}).observe(el);
-    }
+        var was=visible;visible=en[0].isIntersecting&&en[0].intersectionRatio>=.35;
+        if(visible&&!was){
+          slides.forEach(function(sl){var im=sl.querySelector('img');if(im)im.loading='eager'});
+          progress(firstWait);restart(firstWait);
+        }else if(!visible){clearTimeout(timer);if(bar)bar.style.transition='none'}
+      },{threshold:[0,.35,.6]}).observe(el);
+    }else{visible=true}
+    document.addEventListener('visibilitychange',function(){
+      if(document.hidden)clearTimeout(timer);
+      else if(visible&&!paused){progress();restart()}
+    });
     /* swipe / drag with live follow + smooth snap */
     var frame=el.querySelector('.slider-frame'),startX=null,dx=0;
     frame.addEventListener('pointerdown',function(e){
@@ -983,15 +997,10 @@ function initSliders(scope){
     frame.addEventListener('pointermove',function(e){
       if(startX===null)return;
       dx=e.clientX-startX;
-      if(Math.abs(dx)>6){
-        track.classList.add('dragging');
-        track.style.transform='translateX(calc('+(-idx*100)+'% + '+dx+'px))';
-      }
     });
     function endDrag(){
       if(startX===null)return;
       var moved=Math.abs(dx)>8;
-      track.classList.remove('dragging');
       if(dx<-42)go(idx+1);else if(dx>42)go(idx-1);else paint();
       if(moved){
         var card=el.closest('[data-open-product]');
@@ -1001,7 +1010,8 @@ function initSliders(scope){
     }
     frame.addEventListener('pointerup',endDrag);
     frame.addEventListener('pointercancel',endDrag);
-    paint();progress();restart();
+    paint();
+    if(visible){progress(firstWait);restart(firstWait)}
   });
 }
 initSliders(document);
