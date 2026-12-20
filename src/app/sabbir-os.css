@@ -1437,3 +1437,15 @@ h1 .hl{animation-duration:4s}
   .hero-aurora,.hero-main .hero-text::before,.salam,.hero-meta span,.hero-pill,.view.on .kpi,.kpi-top svg,.kpi::after,
   .term,.term::after,.tdot,.view.on .grid2>.panel,.feed-ic,.mini-row,.spot-visual::after{animation:none!important}
 }
+
+/* skills v12: devops mode + more planets */
+.orbit-stage[data-mode="devops"]{--accent:#38bdf8}
+#skillSeg{flex-wrap:wrap}
+.orbit-stage[data-count="7"] .orb,.orbit-stage[data-count="8"] .orb{width:58px;height:58px}
+.orbit-stage[data-count="7"] .orbit-node,.orbit-stage[data-count="8"] .orbit-node{width:82px}
+@media (max-width:640px){
+  .orbit-stage[data-count="7"] .orb,.orbit-stage[data-count="8"] .orb{width:46px;height:46px}
+  .orbit-stage[data-count="7"] .orbit-node,.orbit-stage[data-count="8"] .orbit-node{width:64px}
+  .orbit-stage[data-count="7"] .orb-label,.orbit-stage[data-count="8"] .orb-label{font-size:9px;padding:2px 6px}
+  #skillSeg button{flex:1 1 40%}
+}
