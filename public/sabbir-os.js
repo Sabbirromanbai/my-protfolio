@@ -51,73 +51,73 @@ var GH_PROFILE='https://github.com/Sabbirromanbai';
 var PRODUCTS=[
   {id:'gashisab',name:'GasHisab',cat:'saas',catLabel:'SAAS · LPG DEALERS',icon:'flame',color:'linear-gradient(140deg,#ffb454,#ff7a45)',status:'live',statusLabel:'LIVE',
    shotUrl:'gashisab — LPG dealer dashboard',github:'https://github.com/Sabbirromanbai/GasHisab-client',live:'https://gashisab-web.sabbirbai811.workers.dev',
-   slides:[{src:'/assets/products/gashisab.jpg',label:'Bangla homepage + dashboard'},{src:'/assets/products/gashisab-2.jpg',label:'Run your LPG business'},{src:'/assets/products/gashisab-3.jpg',label:'FAQ in Bangla'}],
+   slides:[{src:'/assets/products/gashisab.webp',label:'Bangla homepage + dashboard'},{src:'/assets/products/gashisab-2.webp',label:'Run your LPG business'},{src:'/assets/products/gashisab-3.webp',label:'FAQ in Bangla'}],
    desc:'LPG dealer SaaS for Bangladesh — stock, refill, customer & plant ledgers, daily hisab. Zero-training UI with plain labels.',
    stack:['React','Node.js','PostgreSQL','Cloudflare'],price:'৳499/mo · 1st month free',users:'LPG dealers, Chattogram first',
    detail:'My dream project and top career priority. Dealers track full/empty cylinders, send empties to plant for refill, and keep customer and plant ledgers fully separate. Historical prices are never overwritten, money is stored in integer poisha, and an in-app AI assistant turns dealer Bangla into hisab entries.'},
   {id:'chamber',name:'Chamber Serial Lite',cat:'saas',catLabel:'SAAS · HEALTHCARE',icon:'ticket',color:'linear-gradient(140deg,#2dd4bf,#0ea5a4)',status:'live',statusLabel:'LIVE',
    shotUrl:'chamber-serial-lite — live serial',github:'https://github.com/Sabbirromanbai/chamber-serial-lite',live:'https://chamber-serial-lite.sabbirbai811.workers.dev',
-   slides:[{src:'/assets/products/chamber.jpg',label:'Live serial homepage'},{src:'/assets/products/chamber-2.jpg',label:'Staff + patient demo'},{src:'/assets/products/chamber-3.jpg',label:'Patient serial screen'}],
+   slides:[{src:'/assets/products/chamber.webp',label:'Live serial homepage'},{src:'/assets/products/chamber-2.webp',label:'Staff + patient demo'},{src:'/assets/products/chamber-3.webp',label:'Patient serial screen'}],
    desc:'Patient serial & queue app for doctor chambers. Patients join by QR — no login, no app install.',
    stack:['Next.js','Neon DB','Cloudflare','QR Flow'],price:'৳499/mo single · ৳999/mo multiple',users:'Doctor chambers',
    detail:'Four server-enforced roles, login-free patients via per-chamber QR code, expired chambers auto-block, and manual bKash/Nagad/Rocket payment claims that I approve. Demo-led sales: show it working, then sell.'},
   {id:'pizzabari',name:'PizzaBari',cat:'app',catLabel:'FOOD DELIVERY PLATFORM',icon:'pizza',color:'linear-gradient(140deg,#fb923c,#ef4444)',status:'live',statusLabel:'LIVE',
    shotUrl:'pizzabari — pizza ordering platform',github:'https://github.com/Sabbirromanbai/Assignment-9-client',live:'https://assignment-9-client-nine.vercel.app/',
-   slides:[{src:'/assets/products/pizzabari.jpg',label:'Homepage'},{src:'/assets/products/pizzabari-2.jpg',label:'Admin dashboard'},{src:'/assets/products/pizzabari-3.jpg',label:'Sign in'},{src:'/assets/products/pizzabari-4.jpg',label:'Vendor subscription'}],
+   slides:[{src:'/assets/products/pizzabari.webp',label:'Homepage'},{src:'/assets/products/pizzabari-2.webp',label:'Admin dashboard'},{src:'/assets/products/pizzabari-3.webp',label:'Sign in'},{src:'/assets/products/pizzabari-4.webp',label:'Vendor subscription'}],
    desc:'Full-stack pizza ordering platform — customers order for a chosen delivery date, vendors manage menu & orders, premium vendors get featured placement.',
    stack:['Next.js 16','React 19','TypeScript','Tailwind CSS 4'],price:'Live website',users:'Customers, vendors & admin',
    detail:'Role-based dashboards for Customers, Vendors and Admin. Customers browse and order pizzas for a chosen delivery date, vendors manage their menu and orders, and premium vendors get featured placement on the homepage through a subscription flow. Pizza mood, Deshi attitude.'},
   {id:'haatbazaar',name:'HaatBazaar',cat:'shop',catLabel:'E-COMMERCE PLATFORM',icon:'store',color:'linear-gradient(140deg,#22c55e,#f59e0b)',status:'build',statusLabel:'IN BUILD',
    shotUrl:'haatbazaar — online shop',github:'https://github.com/Sabbirromanbai/haatbazaar',live:'https://haatbazaar.vercel.app',
-   slides:[{src:'/assets/products/haatbazaar.jpg',label:'Storefront'},{src:'/assets/products/haatbazaar-2.jpg',portrait:true,label:'Product page · mobile'},{src:'/assets/products/haatbazaar-3.jpg',label:'Deal hero'}],
+   slides:[{src:'/assets/products/haatbazaar.webp',label:'Storefront'},{src:'/assets/products/haatbazaar-2.webp',portrait:true,label:'Product page · mobile'},{src:'/assets/products/haatbazaar-3.webp',label:'Deal hero'}],
    desc:'Bangladeshi e-commerce website — 58 real products, 6 categories, cart, wishlist, orders, cash on delivery + bKash. Hater jinish, ghore boshe.',
    stack:['React 19','TypeScript','Tailwind CSS 4','Drizzle ORM'],price:'COD + bKash checkout',users:'Online shoppers, Bangladesh',
    detail:'A clean, simple e-commerce platform built for Bangladeshi shoppers: search, category shelves, deal slider, product details, cart and orders — all prices in taka, no dollar confusion. ৳2,500+ order-e delivery FREE, cash on delivery or bKash.'},
   {id:'stockpilot',name:'StockPilot Pro',cat:'app',catLabel:'APP · WHOLESALE / DISTRIBUTOR',icon:'box',color:'linear-gradient(140deg,#5eb1ff,#7c6cff)',status:'build',statusLabel:'IN BUILD',
    shotUrl:'stockpilot-pro — wholesale dashboard',github:GH_PROFILE,live:'https://wa.me/8801608941748?text=Hello%20Sabbir%2C%20I%20want%20a%20StockPilot%20Pro%20demo',liveLabel:'Request Demo',
-   slides:[{src:'/assets/products/stockpilot.jpg',label:'Dashboard'},{src:'/assets/products/stockpilot-2.jpg',label:'Products'},{src:'/assets/products/stockpilot-3.jpg',label:'Sales'},{src:'/assets/products/stockpilot-4.jpg',label:'Invoice'}],
+   slides:[{src:'/assets/products/stockpilot.webp',label:'Dashboard'},{src:'/assets/products/stockpilot-2.webp',label:'Products'},{src:'/assets/products/stockpilot-3.webp',label:'Sales'},{src:'/assets/products/stockpilot-4.webp',label:'Invoice'}],
    desc:'Wholesale & distributor system — Flutter offline-first mobile app + web dashboard + API.',
    stack:['Flutter','Next.js','NestJS','PostgreSQL'],price:'Marketplace $79–$129 planned',users:'Wholesalers & distributors',
    detail:'Maybe the best project of my life. Full spec: offline-first Flutter app, Next.js web, NestJS + PostgreSQL backend. Regression suite passed 274/274 on the real API + database. Premium colourful mobile login with glassmorphism and animation.'},
   {id:'novaadmin',name:'NovaAdmin',cat:'template',catLabel:'TEMPLATE · FOR SALE',icon:'layout',color:'linear-gradient(140deg,#c8f169,#7fb80f)',status:'sale',statusLabel:'FOR SALE',
    shotUrl:'novaadmin — Next.js dashboard template',github:GH_PROFILE,live:'https://www.sellanycode.com/item/29222/novaadmin-nextjs-admin-dashboard-template-with-auth-billing-ui-and-command-palette',liveLabel:'View Listing',
-   slides:[{src:'/assets/products/novaadmin.jpg',label:'Landing page'},{src:'/assets/products/novaadmin-2.jpg',label:'Dark overview'},{src:'/assets/products/novaadmin-3.jpg',label:'Analytics'},{src:'/assets/products/novaadmin-4.jpg',label:'Premium login'}],
+   slides:[{src:'/assets/products/novaadmin.webp',label:'Landing page'},{src:'/assets/products/novaadmin-2.webp',label:'Dark overview'},{src:'/assets/products/novaadmin-3.webp',label:'Analytics'},{src:'/assets/products/novaadmin-4.webp',label:'Premium login'}],
    desc:'Next.js SaaS / admin dashboard template — Stripe-clean design, strong animation, premium login.',
    stack:['Next.js','TypeScript','Tailwind','Framer Motion'],price:'$49 regular · $149 extended',users:'Developers & SaaS founders',
    detail:'A sellable product, not a demo. Clean light design in the Stripe style, no childish look, no AI-slop copy. Live on SellAnyCode marketplace with more marketplaces in review.'},
   {id:'hisab360',name:'HISAB360',cat:'app',catLabel:'BUSINESS HISAB APP',icon:'calculator',color:'linear-gradient(140deg,#34d399,#0ea5e9)',status:'live',statusLabel:'LIVE',
    shotUrl:'hisab360 — shamiti & trading hisab',github:'https://github.com/Sabbirromanbai/Hisab360',live:'https://web-liart-eight-62.vercel.app/',
-   slides:[{src:'/assets/products/hisab360.jpg',label:'Dashboard'},{src:'/assets/products/hisab360-2.jpg',portrait:true,label:'Shamiti collection'},{src:'/assets/products/hisab360-3.jpg',portrait:true,label:'Jahangir Trading'}],
+   slides:[{src:'/assets/products/hisab360.webp',label:'Dashboard'},{src:'/assets/products/hisab360-2.webp',portrait:true,label:'Shamiti collection'},{src:'/assets/products/hisab360-3.webp',portrait:true,label:'Jahangir Trading'}],
    desc:'Simple business hisab, clear result — Shamiti collection, trading buy/sale and ledger in one app, with Groq AI voice hisab lookup in Bangla.',
    stack:['TypeScript','Tailwind CSS','Groq AI','Vercel'],price:'Live business app',users:'Shamiti members & traders',
    detail:'A real live app used daily: Shamiti member deposits and collection trend, Jahangir Trading buy/sale with weight and due tracking, and a ledger — plus a Groq-powered AI assistant with voice that finds any hisab by Bangla name. Mobile bottom-nav, built for one-thumb use.'},
   {id:'carenova',name:'CareNova',cat:'ai',catLabel:'AI · HEALTHCARE',icon:'heart',color:'linear-gradient(140deg,#fb7185,#f472b6)',status:'live',statusLabel:'LIVE',
    shotUrl:'carenova — smart care platform',github:'https://github.com/Sabbirromanbai/carenova-client',live:'https://carenova-client.vercel.app/',
-   slides:[{src:'/assets/products/carenova.jpg',label:'Homepage'},{src:'/assets/products/carenova-2.jpg',label:'Nova AI assistant'}],
+   slides:[{src:'/assets/products/carenova.webp',label:'Homepage'},{src:'/assets/products/carenova-2.webp',label:'Nova AI assistant'}],
    desc:'Healthcare platform with Nova AI assistant and Stripe Checkout payments.',
    stack:['React','Node.js','Stripe','AI Chat'],price:'Stripe Checkout (test-verified)',users:'Patients & doctors',
    detail:'Slot booking, payments and an AI assistant. Verified the hard way: tested the live site as a real user clicking through every flow, not just API tests. That lesson is now my rule for every product.'},
   {id:'aichat',name:'AI Automation Website',cat:'ai',catLabel:'AI · CLIENT SERVICE',icon:'bot',color:'linear-gradient(140deg,#facc15,#fb923c)',status:'live',statusLabel:'LIVE',
    shotUrl:'ai-automation — chatbot setup',github:'https://github.com/Sabbirromanbai/ai-automation-chatbot-website',live:'https://ai-automation-chatbot-website.pages.dev',
-   slides:[{src:'/assets/products/aichat.jpg',label:'Homepage + chatbot'},{src:'/assets/products/aichat-2.jpg',label:'Services demo'},{src:'/assets/products/aichat-3.jpg',label:'Bangla automation hero'}],
+   slides:[{src:'/assets/products/aichat.webp',label:'Homepage + chatbot'},{src:'/assets/products/aichat-2.webp',label:'Services demo'},{src:'/assets/products/aichat-3.webp',label:'Bangla automation hero'}],
    desc:'Colourful friendly 3D website with a working AI chatbot + WhatsApp — sold to local businesses.',
    stack:['HTML/CSS/JS','AI Chatbot','3D Motion','Cloudflare'],price:'৳1,499 – ৳5,999 plans',users:'Local businesses',
    detail:'Free demo first, then the client decides. Working chatbot, WhatsApp contact, premium poster-style design. My name nowhere on it — the work speaks first.'},
   {id:'goodtogether',name:'GoodTogether',cat:'app',catLabel:'COMMUNITY PLATFORM',icon:'users',color:'linear-gradient(140deg,#2dd4bf,#059669)',status:'live',statusLabel:'LIVE',
    shotUrl:'goodtogether — community events',github:'https://github.com/Sabbirromanbai/A-client',live:'https://a-client-beta.vercel.app',
-   slides:[{src:'/assets/products/goodtogether.jpg',label:'Homepage'},{src:'/assets/products/goodtogether-2.jpg',label:'Community impact stats'}],
+   slides:[{src:'/assets/products/goodtogether.webp',label:'Homepage'},{src:'/assets/products/goodtogether-2.webp',label:'Community impact stats'}],
    desc:'Community platform with events — find your people, join community events, and turn a little time together into lasting positive impact.',
    stack:['Next.js','TypeScript','Express.js','MongoDB','Better Auth'],price:'Community platform',users:'Volunteers & event organizers',
    detail:'Together We Make Change. Explore events, create events, join the community — with live impact numbers: 1,450+ active volunteers, 180+ events completed, 24,000+ lives impacted. Small actions, lasting impact.'},
   {id:'messmanager',name:'Mess Manager',cat:'app',catLabel:'MESS MEAL HISAB APP',icon:'utensils',color:'linear-gradient(140deg,#a3e635,#16a34a)',status:'live',statusLabel:'LIVE',
    shotUrl:'mess-manager — meal board',github:'https://github.com/Sabbirromanbai/MassManager',live:'https://massmanager-gamma.vercel.app/',
-   slides:[{src:'/assets/products/messmanager.jpg',label:'Mess dashboard'},{src:'/assets/products/messmanager-2.jpg',label:'Meal board'},{src:'/assets/products/messmanager-3.jpg',portrait:true,label:'Meal board · mobile'}],
+   slides:[{src:'/assets/products/messmanager.webp',label:'Mess dashboard'},{src:'/assets/products/messmanager-2.webp',label:'Meal board'},{src:'/assets/products/messmanager-3.webp',portrait:true,label:'Meal board · mobile'}],
    desc:'Runs our real mess — daily meal board, bazar hisab, meal rate and member dues, all in Bangla. Manager rotates every 2 months.',
    stack:['Next.js','TypeScript','MongoDB Atlas','Better Auth'],price:'Daily mess hisab',users:'Mess members & manager',
    detail:'Built for our own mess and used every day: who ate which meal, bazar cost, monthly meal rate, advance money and dues per member. Only the current manager edits, and meal entry happens only when a person actually eats.'},
   {id:'lpgtank',name:'Delta LPG Tank',cat:'app',catLabel:'ANDROID APP · TANK STOCK',icon:'fuel',color:'linear-gradient(140deg,#fbbf24,#059669)',status:'build',statusLabel:'APK v1.8',
    shotUrl:'delta-lpg-tank — stock app',github:GH_PROFILE,live:'https://wa.me/8801608941748?text=Hello%20Sabbir%2C%20I%20want%20the%20Delta%20LPG%20Tank%20app%20demo',liveLabel:'Request APK Demo',
-   slides:[{src:'/assets/products/lpgtank.jpg',portrait:true,label:'Dashboard · dark'},{src:'/assets/products/lpgtank-2.jpg',portrait:true,label:'Dashboard · light'},{src:'/assets/products/lpgtank-3.jpg',portrait:true,label:'Quick actions'},{src:'/assets/products/lpgtank-4.jpg',portrait:true,label:'Stock summary'}],
+   slides:[{src:'/assets/products/lpgtank.webp',portrait:true,label:'Dashboard · dark'},{src:'/assets/products/lpgtank-2.webp',portrait:true,label:'Dashboard · light'},{src:'/assets/products/lpgtank-3.webp',portrait:true,label:'Quick actions'},{src:'/assets/products/lpgtank-4.webp',portrait:true,label:'Stock summary'}],
    desc:'Android app for LPG tank stock — dip reading to liter/kg/MT, total stock, truck unload, history and reports, with live sync.',
    stack:['HTML/CSS/JS','Android APK','Live Sync','Bangla UI'],price:'Android APK v1.8',users:'LPG tank stock team',
    detail:'Enter the dip reading and the app calculates liter, kg and MT for every tank, total stock and full-cylinder equivalent — in Bangla, dark and light mode, with quick actions for new reading, truck unload, history and reports.'}
@@ -174,32 +174,32 @@ var JOURNEY=[
    title:'Started programming in 2021 — JavaScript first',
    desc:'Programming journey started in <b>2021</b>, self-taught from zero: <b>HTML, CSS, JavaScript</b>, then React, Next.js, Node and databases. I learned by building real things for real people — like <b>Mess Manager</b>, which still runs our mess hisab every single day.',
    tags:['Since 2021','JavaScript first','Self-taught','Build to learn'],stat:'2021',statLabel:'CODING<br>STARTED',
-   imgs:[{src:'/assets/journey/coding.jpg',label:'Learning JavaScript — first code since 2021'},{src:'/assets/products/messmanager.jpg',label:'Mess Manager — built for our real mess'},{src:'/assets/products/messmanager-2.jpg',label:'Daily meal board'},{src:'/assets/products/messmanager-3.jpg',portrait:true,label:'Meal board · mobile'}]},
+   imgs:[{src:'/assets/journey/coding.webp',label:'Learning JavaScript — first code since 2021'},{src:'/assets/products/messmanager.webp',label:'Mess Manager — built for our real mess'},{src:'/assets/products/messmanager-2.webp',label:'Daily meal board'},{src:'/assets/products/messmanager-3.webp',portrait:true,label:'Meal board · mobile'}]},
   {ver:'v1.1',date:'2023',phase:'THE START',color:'#5eb1ff',
    title:'HSC done — Humanities',
    desc:'No CSE degree, no shortcut. A <b>humanities student from Bangladesh</b> who decided one thing clearly: I will build products, not wait for permission. Kachalong Government College is where the road begins.',
    tags:['Humanities','Bangladesh','No shortcut','Big dream'],stat:'2023',statLabel:'HSC DONE<br>HUMANITIES',
-   imgs:[{src:'/assets/journey/college.jpg',label:'কাচালং সরকারি কলেজ — Kachalong Government College'}]},
+   imgs:[{src:'/assets/journey/college.webp',label:'কাচালং সরকারি কলেজ — Kachalong Government College'}]},
   {ver:'v2.0',date:'BUILD MODE',phase:'REAL PRODUCTS',color:'#c8f169',
    title:'Shipped products for real businesses',
    desc:'<b>GasHisab</b> for LPG dealers, <b>Chamber Serial Lite</b> for doctor chambers, <b>CareNova</b> with AI + Stripe payments. Each one taught me what tutorials never teach: real users, real problems, real hisab that must never break.',
    tags:['GasHisab','Chamber Serial Lite','CareNova','AI + Stripe'],stat:'12',statLabel:'REAL PRODUCTS<br>SHIPPED & LIVE',
-   imgs:[{src:'/assets/products/gashisab.jpg',label:'GasHisab — LPG dealer SaaS'},{src:'/assets/products/chamber.jpg',label:'Chamber Serial Lite — live serial'},{src:'/assets/products/carenova.jpg',label:'CareNova — AI healthcare'}]},
+   imgs:[{src:'/assets/products/gashisab.webp',label:'GasHisab — LPG dealer SaaS'},{src:'/assets/products/chamber.webp',label:'Chamber Serial Lite — live serial'},{src:'/assets/products/carenova.webp',label:'CareNova — AI healthcare'}]},
   {ver:'v2.1',date:'SELL MODE',phase:'MAKE IT EARN',color:'#ffb454',
    title:'Templates, e-commerce & freelancing',
    desc:'<b>NovaAdmin</b> template live for sale, <b>HaatBazaar</b> e-commerce with 58 real products, <b>StockPilot Pro</b> wholesale system — and <b>4 Fiverr gigs</b> active. This chapter taught me how products actually make money.',
    tags:['NovaAdmin $49/$149','HaatBazaar','StockPilot Pro','4 Fiverr gigs'],stat:'274',statLabel:'TESTS PASSED<br>STOCKPILOT PRO',
-   imgs:[{src:'/assets/products/novaadmin.jpg',label:'NovaAdmin — template for sale'},{src:'/assets/products/haatbazaar.jpg',label:'HaatBazaar — e-commerce platform'},{src:'/assets/products/stockpilot.jpg',label:'StockPilot Pro — wholesale dashboard'}]},
+   imgs:[{src:'/assets/products/novaadmin.webp',label:'NovaAdmin — template for sale'},{src:'/assets/products/haatbazaar.webp',label:'HaatBazaar — e-commerce platform'},{src:'/assets/products/stockpilot.webp',label:'StockPilot Pro — wholesale dashboard'}]},
   {ver:'v2.2',date:'DEC 2026',phase:'RECOGNITION',color:'#fb7185',
    title:'Hired — and global training next',
    desc:'Marked <b>hired in Team Maestros</b>, and selected for <b>Itransition Intern Developer training</b> from February 2027 after a 95% placement test. Proof that a self-taught builder from Bangladesh can stand on a global stage.',
    tags:['Team Maestros · Hired','Itransition · Feb 2027','95% placement test'],stat:'95%',statLabel:'PLACEMENT TEST<br>ITRANSITION',
-   imgs:[{src:'/assets/journey/hired.jpg',label:'Hired — team celebration'},{src:'/assets/products/pizzabari.jpg',label:'PizzaBari — food delivery platform'},{src:'/assets/products/hisab360.jpg',label:'HISAB360 — live business hisab'},{src:'/assets/products/goodtogether.jpg',label:'GoodTogether — community platform'}]},
+   imgs:[{src:'/assets/journey/hired.webp',label:'Hired — team celebration'},{src:'/assets/products/pizzabari.webp',label:'PizzaBari — food delivery platform'},{src:'/assets/products/hisab360.webp',label:'HISAB360 — live business hisab'},{src:'/assets/products/goodtogether.webp',label:'GoodTogether — community platform'}]},
   {ver:'v3.0',date:'NEXT',phase:'THE DESTINATION',color:'#f5c86b',future:true,
    title:'AI-powered web engineer → SaaS founder',
    desc:'Forward Deployed Engineering mindset: <b>go inside a real business, find the real problem, build, deploy, measure the result.</b> The goal is clear — paying customers, recurring revenue, and Bangladeshi problems solved by Bangladeshi products.',
    tags:['FDE mindset','Paying customers','Recurring revenue','SaaS founder'],stat:'∞',statLabel:'AMBITION<br>STILL LOADING…',
-   imgs:[{src:'/assets/products/gashisab-2.jpg',label:'GasHisab — run your LPG business'},{src:'/assets/products/aichat.jpg',label:'AI automation website — live chatbot'},{src:'/assets/sabbir.jpg',label:'Sabbir Roman — next chapter loading'}]}
+   imgs:[{src:'/assets/products/gashisab-2.webp',label:'GasHisab — run your LPG business'},{src:'/assets/products/aichat.webp',label:'AI automation website — live chatbot'},{src:'/assets/sabbir.webp',label:'Sabbir Roman — next chapter loading'}]}
 ];
 
 /* ---------- Nav ---------- */
@@ -232,6 +232,7 @@ function tickClock(){
   try{$('#clock').textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Dhaka',hour12:false})}catch(e){}
 }
 tickClock();setInterval(tickClock,1000);
+document.addEventListener('visibilitychange',function(){document.body.classList.toggle('tab-hidden',document.hidden)});
 
 /* ---------- Theme ---------- */
 function toggleTheme(){document.body.classList.toggle('light');toast(document.body.classList.contains('light')?'Light mode on':'Dark premium mode on')}
@@ -487,9 +488,9 @@ function drawOrbit(){
   });
 }
 function orbitLoop(ts){
-  requestAnimationFrame(orbitLoop);
   var view=$('#view-skills');
-  if(!view.classList.contains('on')||document.hidden){orbit.last=ts;return}
+  if(!view.classList.contains('on')||document.hidden){orbit.started=false;orbit.last=0;return}
+  requestAnimationFrame(orbitLoop);
   var dt=Math.min(ts-(orbit.last||ts),50);orbit.last=ts;
   if(!orbit.paused&&!SKILL_REDUCED)orbit.t+=dt;
   drawOrbit();
@@ -500,6 +501,7 @@ function animateBars(){ /* entering skills view: wake the constellation */
 }
 renderSkills();
 animateBars();
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&$('#view-skills').classList.contains('on'))animateBars()});
 var orbitStageEl=$('#orbitStage');
 orbitStageEl.addEventListener('pointerenter',function(){orbit.paused=true});
 orbitStageEl.addEventListener('pointerleave',function(){orbit.paused=false});
@@ -536,7 +538,7 @@ $('#skillSeg').addEventListener('click',function(e){
 var J_REDUCED=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 $('#journeyLog').innerHTML=JOURNEY.map(function(j,i){
   var imgs=j.imgs.map(function(im,k){
-    return '<img src="'+im.src+'" alt="'+im.label+'" loading="'+(k===0?'eager':'lazy')+'" class="'+(k===0?'on':'')+'" data-label="'+im.label+'">';
+    return '<img src="'+im.src+'" alt="'+im.label+'" loading="lazy" decoding="async" class="'+(k===0?'on':'')+'" data-label="'+im.label+'">';
   }).join('');
   var dots=j.imgs.length>1?'<div class="j-dots">'+j.imgs.map(function(_,k){
     return '<button data-jdot="'+k+'" class="'+(k===0?'on':'')+'" aria-label="Show image '+(k+1)+' of '+j.ver+'"><i></i></button>';
@@ -561,7 +563,7 @@ $('#jPills').innerHTML=JOURNEY.map(function(j,i){
 /* filmstrip: first real screenshot of every product, looping */
 (function(){
   var figs=PRODUCTS.map(function(p){
-    return '<figure><img src="'+p.slides[0].src+'" alt="'+p.name+' — real screenshot" loading="lazy"><figcaption>'+p.name.toUpperCase()+' · '+p.statusLabel+'</figcaption></figure>';
+    return '<figure><img src="'+p.slides[0].src+'" alt="'+p.name+' — real screenshot" loading="lazy" decoding="async"><figcaption>'+p.name.toUpperCase()+' · '+p.statusLabel+'</figcaption></figure>';
   }).join('');
   $('#jFilm').innerHTML=figs+figs;
 })();
@@ -733,7 +735,7 @@ var MISSIONS=[
    points:['Premium, colourful, mobile-first design','AI chatbot + WhatsApp button built in','E-commerce, landing page or business site','Free demo before you decide anything'],
    chips:['E-COMMERCE','LANDING PAGE','AI CHATBOT','WHATSAPP'],
    cta:'Start my website →',subject:'Website project for Sabbir',
-   imgs:[{src:'/assets/products/haatbazaar.jpg',label:'HaatBazaar — e-commerce storefront'},{src:'/assets/products/pizzabari.jpg',label:'PizzaBari — ordering platform'},{src:'/assets/products/aichat.jpg',label:'AI automation website — live chatbot'}]},
+   imgs:[{src:'/assets/products/haatbazaar.webp',label:'HaatBazaar — e-commerce storefront'},{src:'/assets/products/pizzabari.webp',label:'PizzaBari — ordering platform'},{src:'/assets/products/aichat.webp',label:'AI automation website — live chatbot'}]},
   {id:'saas',num:'MISSION 02',color:'#c8f169',icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09Z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2Z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>',
    title:'Your SaaS, built',short:'Auth, payments, database, dashboard, deploy — the full product, like GasHisab.',
    stageTitle:'Your product, end to end',url:'your-saas — dashboard + payments',
@@ -741,7 +743,7 @@ var MISSIONS=[
    points:['Secure login + user roles (RBAC)','Stripe payments + webhooks','Admin dashboard / CRM included','MongoDB / PostgreSQL backend, deployed live'],
    chips:['SAAS MVP','DASHBOARD','STRIPE','DATABASE'],
    cta:'Build my product →',subject:'SaaS MVP project for Sabbir',
-   imgs:[{src:'/assets/products/gashisab.jpg',label:'GasHisab — LPG dealer SaaS'},{src:'/assets/products/chamber.jpg',label:'Chamber Serial Lite — live serial'},{src:'/assets/products/stockpilot.jpg',label:'StockPilot Pro — wholesale dashboard'},{src:'/assets/products/novaadmin.jpg',label:'NovaAdmin — dashboard template'}]},
+   imgs:[{src:'/assets/products/gashisab.webp',label:'GasHisab — LPG dealer SaaS'},{src:'/assets/products/chamber.webp',label:'Chamber Serial Lite — live serial'},{src:'/assets/products/stockpilot.webp',label:'StockPilot Pro — wholesale dashboard'},{src:'/assets/products/novaadmin.webp',label:'NovaAdmin — dashboard template'}]},
   {id:'rescue',num:'MISSION 03',color:'#ffb454',icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>',
    title:'Fix my AI-built app',short:'Built with Lovable, Bolt, v0 or Cursor — and now it is broken? I fix & deploy it.',
    stageTitle:'Broken app? Rescue mission',url:'your-app — fixed & deployed',
@@ -749,7 +751,7 @@ var MISSIONS=[
    points:['Bug fix by a real developer, root cause first','Deploy live, verified clicking through','Honest report of what was wrong','Polish: speed, design and mobile fixes'],
    chips:['BUG FIX','DEPLOY','LOVABLE · BOLT · V0','CURSOR'],
    cta:'Rescue my app →',subject:'Fix my app Sabbir',
-   imgs:[{src:'/assets/products/carenova.jpg',label:'CareNova — AI healthcare, live-verified'},{src:'/assets/products/hisab360.jpg',label:'HISAB360 — live business hisab'},{src:'/assets/products/messmanager.jpg',label:'Mess Manager — used every day'}]}
+   imgs:[{src:'/assets/products/carenova.webp',label:'CareNova — AI healthcare, live-verified'},{src:'/assets/products/hisab360.webp',label:'HISAB360 — live business hisab'},{src:'/assets/products/messmanager.webp',label:'Mess Manager — used every day'}]}
 ];
 (function(){
   var stage=$('#hireStage');if(!stage)return;

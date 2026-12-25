@@ -12,10 +12,10 @@ export const metadata: Metadata = {
     title: "Md. Sabbir Hossen (Sabbir Roman) — Full-Stack Developer & SaaS Builder",
     description: "SABBIR OS — a SaaS-dashboard portfolio: 12 real products, skills, journey and contact. Open to remote work.",
     type: "website",
-    images: ["/assets/sabbir.jpg"],
+    images: ["/assets/sabbir.webp"],
   },
-  twitter: { card: "summary_large_image", images: ["/assets/sabbir.jpg"] },
-  icons: { icon: "/assets/sabbir.jpg" },
+  twitter: { card: "summary_large_image", images: ["/assets/sabbir.webp"] },
+  icons: { icon: "/assets/sabbir.webp" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
